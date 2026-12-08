@@ -12,6 +12,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write                 # to delete old copies of the crawl archive from the Actions cache
 
 jobs:
   crawl:
@@ -20,11 +21,41 @@ jobs:
     env:
       MP_USER_AGENT: "MediaPulseBot/5.0 (+https://mediapulse.africa/bot; bot@mediapulse.africa)"  # use your real URL/email
       NEWS_API_KEY: ${{ secrets.NEWS_API_KEY }}
+      # The crawl archive (data/mediapulse.db) lives in the Actions cache, not Git LFS: it passed GitHub's 2 GB limit
+      # for one LFS file on 2026-12-08, and every run stored a new 2 GB copy. The CSV exports are still committed, and
+      # are rewritten from the archive each run, so they are never downloaded.
+      GIT_LFS_SKIP_SMUDGE: "1"
 
     steps:
       - uses: actions/checkout@v5
         with:
-          lfs: true
+          lfs: false
+
+      - name: Restore the crawl archive
+        id: archive
+        uses: actions/cache/restore@v4
+        with:
+          path: data/mediapulse.db
+          key: mediapulse-db-${{ github.run_id }}
+          restore-keys: mediapulse-db-
+
+      - name: No copy in the cache - take the last one committed to Git LFS
+        if: steps.archive.outputs.cache-matched-key == ''
+        run: |
+          git fetch --quiet --unshallow || true
+          rev=$(git log -1 --diff-filter=AM --format=%H -- data/mediapulse.db)
+          [ -n "$rev" ] || { echo "::error::The crawl archive is in neither the Actions cache nor Git history"; exit 1; }
+          git lfs fetch origin "$rev" --include=data/mediapulse.db
+          mkdir -p data
+          git show "$rev:data/mediapulse.db" | git lfs smudge data/mediapulse.db > data/mediapulse.db
+          echo "::warning::The crawl archive came from Git LFS (commit ${rev:0:7}), not the Actions cache. Articles crawled after that commit are fetched again if the outlets still list them."
+
+      - name: Check the archive opens
+        id: restored
+        run: |
+          n=$(python3 -c "import sqlite3; print(sqlite3.connect('data/mediapulse.db').execute('SELECT COUNT(*) FROM articles').fetchone()[0])")
+          echo "articles=$n" >> "$GITHUB_OUTPUT"
+          echo "The crawl archive holds $n articles"
 
       - uses: actions/setup-python@v6
         with:
@@ -79,12 +110,39 @@ jobs:
             python sync_postgres.py
           fi
 
+      # Saved after the sync, so the sync's watermark (kept inside the archive) carries over. A crawl that fails part-way
+      # still keeps what it collected, but an archive that lost articles, or no longer opens, is never saved over the last good one.
+      - name: Check the archive before saving it
+        id: check
+        if: always() && steps.restored.outcome == 'success'
+        run: |
+          n=$(python3 -c "import sqlite3; print(sqlite3.connect('data/mediapulse.db').execute('SELECT COUNT(*) FROM articles').fetchone()[0])")
+          was=${{ steps.restored.outputs.articles }}
+          [ "$n" -ge "$was" ] || { echo "::error::The archive shrank from $was to $n articles; not saving it"; exit 1; }
+          echo "Saving $n articles ($((n - was)) new this run)"
+
+      - name: Save the crawl archive
+        id: save
+        if: always() && steps.check.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: data/mediapulse.db
+          key: mediapulse-db-${{ github.run_id }}
+
+      - name: Keep only the two newest copies of the archive
+        if: always() && steps.save.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh cache list --key mediapulse-db- --sort created_at --order desc --limit 100 --json id -q '.[2:][].id' \
+            | xargs -r -n1 gh cache delete
+
       - name: Commit results
         if: always() && steps.crawl.outcome != 'skipped'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily_news.csv data/brand_mentions.csv data/mediapulse.db 2>/dev/null || git add -A daily_news.csv data/ 2>/dev/null || true
+          git add daily_news.csv data/brand_mentions.csv 2>/dev/null || true
           git diff --cached --quiet && { echo "Nothing new"; exit 0; }
           git commit -m "Update pipeline data"
           git pull --rebase

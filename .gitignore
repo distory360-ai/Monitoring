@@ -11,3 +11,6 @@ __pycache__/
 data/pipeline.log
 data/log.txt
 data/search_*.csv
+
+# The crawl archive lives in the Actions cache (see .github/workflows/scraper.yml), not in Git
+data/mediapulse.db
