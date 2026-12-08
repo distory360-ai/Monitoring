@@ -47,7 +47,9 @@ jobs:
           [ -n "$rev" ] || { echo "::error::The crawl archive is in neither the Actions cache nor Git history"; exit 1; }
           git lfs fetch origin "$rev" --include=data/mediapulse.db
           mkdir -p data
-          git show "$rev:data/mediapulse.db" | git lfs smudge data/mediapulse.db > data/mediapulse.db
+          # GIT_LFS_SKIP_SMUDGE (set for the job) would make smudge hand back the pointer itself
+          git show "$rev:data/mediapulse.db" | env -u GIT_LFS_SKIP_SMUDGE git lfs smudge data/mediapulse.db > data/mediapulse.db
+          ls -l data/mediapulse.db
           echo "::warning::The crawl archive came from Git LFS (commit ${rev:0:7}), not the Actions cache. Articles crawled after that commit are fetched again if the outlets still list them."
 
       - name: Check the archive opens
