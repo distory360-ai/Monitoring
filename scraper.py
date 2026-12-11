@@ -592,6 +592,8 @@ SOURCES = [
     {"name": "Kigali Today", "url": "https://www.kigalitoday.com", "country": "RW", "lang": "rw", "tier": "national"},
     {"name": "Bukedde", "url": "https://www.bukedde.co.ug", "country": "UG", "lang": "lg", "tier": "national"},
     {"name": "Isolezwe", "url": "https://isolezwe.co.za", "country": "ZA", "lang": "zu", "tier": "national"},
+    {"name": "Isolezwe lesiXhosa", "url": "https://isolezwelesixhosa.co.za", "country": "ZA", "lang": "xh",
+     "tier": "national", "feeds": ["https://isolezwelesixhosa.co.za/atom/"]},
     {"name": "Maroela Media", "url": "https://maroelamedia.co.za", "country": "ZA", "lang": "af", "tier": "national"},
     {"name": "Kwayedza", "url": "https://www.kwayedza.co.zw", "country": "ZW", "lang": "sn", "tier": "national"},
     {"name": "Hespress (Arabic)", "url": "https://www.hespress.com", "country": "MA", "lang": "ar", "tier": "national"},
@@ -765,6 +767,9 @@ SOURCES = [
     {"name": "Le Matin (Maroc)", "url": "https://lematin.ma", "country": "MA", "lang": "fr", "tier": "national"},
     {"name": "TSA Algérie", "url": "https://www.tsa-algerie.com", "country": "DZ", "lang": "fr", "tier": "national"},
     {"name": "APS Algérie", "url": "https://www.aps.dz", "country": "DZ", "lang": "fr", "tier": "national"},
+    # APS's Tamazight service in Latin script (Kabyle-based); /tamazight-tif is the same news in Tifinagh
+    {"name": "APS Tamazight", "url": "https://www.aps.dz/tamazight-tal", "country": "DZ", "lang": "ber",
+     "tier": "national"},
     {"name": "Kapitalis", "url": "https://kapitalis.com", "country": "TN", "lang": "fr", "tier": "national"},
     {"name": "Business News Tunisie", "url": "https://www.businessnews.com.tn", "country": "TN", "lang": "fr",
      "tier": "trade"},
@@ -2007,6 +2012,24 @@ def _extract_page(html: str, url: str) -> tuple[str, Optional[dict]]:
     return "no_text", None
 
 
+_EMBEDDED_DATE = re.compile(r'(?:publish_date|datePublished|published_at|publishedAt)\\?"\s*:\s*\\?"(\d{4}-\d{2}-\d{2}T[\d:.]+Z?)')
+
+
+def embedded_date(html: str, url: str) -> Optional[str]:
+    """Script-built pages (Next.js, e.g. aps.dz) keep each article's date in their page data, not in meta tags, and
+    trafilatura then takes the first date it finds: on aps.dz a category's creation date (2024), so every article
+    looked too old to keep. Reads the date that follows this article's own id in that data."""
+    last = unquote(urlparse(url).path.rstrip("/").rsplit("/", 1)[-1])
+    key = last.split("-", 1)[0]
+    if len(key) < 6:
+        return None
+    for m in re.finditer(r'(?:alias|slug|url)\\?"\s*:\s*\\?"[^"\\]*' + re.escape(key), html):
+        d = _EMBEDDED_DATE.search(html, m.end(), m.end() + 3000)
+        if d:
+            return d.group(1)
+    return None
+
+
 async def fetch_candidate(f: Fetcher, c: Candidate):
     if not c.fetch:
         return "hint", c, None, c.url
@@ -2024,6 +2047,9 @@ async def fetch_candidate(f: Fetcher, c: Candidate):
     if meta is None:
         return status, c, None, final
     meta["_page_lang"] = page_lang(res.resp.text)
+    embedded = embedded_date(res.resp.text, final)
+    if embedded and embedded[:10] > str(meta.get("date") or "")[:10]:      # only ever moves a date later
+        meta["date"] = embedded
     return status, c, meta, final
 
 
