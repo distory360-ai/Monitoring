@@ -1,0 +1,10034 @@
+[
+{
+"name": "Correio da Kianda",
+"url": "https://correiokianda.info",
+"country": "AO",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://correiokianda.info/feed/"
+]
+},
+{
+"name": "Folha 8",
+"url": "https://jornalf8.net",
+"country": "AO",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://jornalf8.net/feed/"
+]
+},
+{
+"name": "Maka Angola",
+"url": "https://www.makaangola.org",
+"country": "AO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.makaangola.org/en/feed/"
+]
+},
+{
+"name": "Mercado",
+"url": "https://mercado.co.ao",
+"country": "AO",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://mercado.co.ao/feed/"
+]
+},
+{
+"name": "Noticias de Angola",
+"url": "https://noticiasdeangola.co.ao",
+"country": "AO",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://noticiasdeangola.co.ao/feed/"
+]
+},
+{
+"name": "O Pais",
+"url": "https://opais.ao",
+"country": "AO",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://opais.ao/feed/"
+]
+},
+{
+"name": "Rádio Mais",
+"url": "https://radiomais.ao",
+"country": "AO",
+"lang": "pt",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radiomais.ao/feed/"
+]
+},
+{
+"name": "Aujourd'hui au Faso",
+"url": "https://aujourd8.net",
+"country": "BF",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://aujourd8.net/feed/"
+]
+},
+{
+"name": "Faso Actu",
+"url": "https://faso-actu.info",
+"country": "BF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://faso-actu.info/feed/"
+]
+},
+{
+"name": "Faso Actu",
+"url": "https://faso-actu.info",
+"country": "BF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://faso-actu.info/feed/"
+]
+},
+{
+"name": "Faso7",
+"url": "https://faso7.com",
+"country": "BF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://faso7.com/feed/"
+]
+},
+{
+"name": "L'Autre Regard",
+"url": "https://www.lautregard.info",
+"country": "BF",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lautregard.info/feed/"
+]
+},
+{
+"name": "L'Economiste du Faso",
+"url": "https://leconomistedufaso.com",
+"country": "BF",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://leconomistedufaso.com/feed/"
+]
+},
+{
+"name": "L'Express du Faso",
+"url": "http://www.lexpressdufaso-bf.com",
+"country": "BF",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lexpressdufaso-bf.com/feed/"
+]
+},
+{
+"name": "Le Pays",
+"url": "https://lepays.bf",
+"country": "BF",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lepays.bf/feed/"
+]
+},
+{
+"name": "Les Affaires",
+"url": "https://lesaffairesbf.com",
+"country": "BF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lesaffairesbf.com/feed/"
+]
+},
+{
+"name": "Nouvelles Afrique",
+"url": "https://nouvellesafrique.com",
+"country": "BF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nouvellesafrique.com/feed/"
+]
+},
+{
+"name": "Sidwaya",
+"url": "https://www.sidwaya.info",
+"country": "BF",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.sidwaya.info/feed/"
+]
+},
+{
+"name": "Wakat Séra",
+"url": "https://www.wakatsera.com",
+"country": "BF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.wakatsera.com/feed/"
+]
+},
+{
+"name": "Burundi Africa Generation",
+"url": "https://burundi-agnews.org",
+"country": "BI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://burundi-agnews.org/feed/"
+]
+},
+{
+"name": "Burundi Forum",
+"url": "https://burundi-forum.org",
+"country": "BI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://burundi-forum.org/feed/"
+]
+},
+{
+"name": "Gouvernement du Burundi",
+"url": "https://primature.gov.bi",
+"country": "BI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://primature.gov.bi/feed/"
+]
+},
+{
+"name": "Iwacu",
+"url": "https://www.iwacu-burundi.org",
+"country": "BI",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.iwacu-burundi.org/feed/"
+]
+},
+{
+"name": "Yaga Burundi",
+"url": "https://www.yaga-burundi.com",
+"country": "BI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.yaga-burundi.com/feed/"
+]
+},
+{
+"name": "24 Heures au Benin",
+"url": "https://www.24haubenin.info",
+"country": "BJ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.24haubenin.info/spip.php?page=backend"
+]
+},
+{
+"name": "Benin Site",
+"url": "http://beninsite.net",
+"country": "BJ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://beninsite.net/feed/"
+]
+},
+{
+"name": "Benin Web TV",
+"url": "https://beninwebtv.com",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://beninwebtv.com/feed/"
+]
+},
+{
+"name": "Boulevard des Infos",
+"url": "https://boulevard-des-infos.com",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://boulevard-des-infos.com/index.php/feed/"
+]
+},
+{
+"name": "Bénin Intelligent",
+"url": "https://beninintelligent.bj",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://beninintelligent.bj/feed/"
+]
+},
+{
+"name": "Capp FM",
+"url": "https://cappfm.com",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://cappfm.com/api/rss.xml"
+]
+},
+{
+"name": "Crystal news",
+"url": "https://infos229.groupecrytalnews.com",
+"country": "BJ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://infos229.groupecrytalnews.com/feed/"
+]
+},
+{
+"name": "E-Télé",
+"url": "https://etelebenin.com",
+"country": "BJ",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://etelebenin.com/feed/"
+]
+},
+{
+"name": "Fraternité",
+"url": "https://www.fraternitebj.info",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.fraternitebj.info/feed/"
+]
+},
+{
+"name": "L'Economiste",
+"url": "https://leconomistebenin.bj",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://leconomistebenin.bj/feed/"
+]
+},
+{
+"name": "Le Matinal",
+"url": "https://lematinal.bj",
+"country": "BJ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lematinal.bj/feed/"
+]
+},
+{
+"name": "Visages du Benin",
+"url": "https://visages-du-benin.com",
+"country": "BJ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://visages-du-benin.bj/feed/"
+]
+},
+{
+"name": "Botswana Unplugged",
+"url": "https://botswanaunplugged.com",
+"country": "BW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://botswanaunplugged.com/feed/"
+]
+},
+{
+"name": "Weekend Post",
+"url": "https://weekendpost.co.bw",
+"country": "BW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://weekendpost.co.bw/feed/"
+]
+},
+{
+"name": "Cap Sud Infos",
+"url": "https://capsud.net",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://capsud.net/feed/"
+]
+},
+{
+"name": "Congo Actu",
+"url": "https://congoactu.net",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://congoactu.net/feed/"
+]
+},
+{
+"name": "Congo Autrement",
+"url": "https://www.congo-autrement.com",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.congo-autrement.com/feed/"
+]
+},
+{
+"name": "Congo Profond",
+"url": "https://congoprofond.net",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://congoprofond.net/feed/"
+]
+},
+{
+"name": "Depeche",
+"url": "https://depeche.cd",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://depeche.cd/feed/"
+]
+},
+{
+"name": "Desk Eco",
+"url": "https://deskeco.com",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://deskeco.com/rss.xml"
+]
+},
+{
+"name": "Election Net",
+"url": "https://election-net.com",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://election-net.com/feed"
+]
+},
+{
+"name": "Foot RDC",
+"url": "https://footrdc.com",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://footrdc.com/feed/"
+]
+},
+{
+"name": "Habari RDC",
+"url": "https://habarirdc.net",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://habarirdc.net/feed/"
+]
+},
+{
+"name": "Journal de Kinshasa",
+"url": "https://www.journaldekinshasa.com",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journaldekinshasa.com/feed/"
+]
+},
+{
+"name": "Le Potentiel",
+"url": "https://lepotentiel.cd",
+"country": "CD",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lepotentiel.cd/feed/"
+]
+},
+{
+"name": "LePoint.cd",
+"url": "https://lepoint.cd",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lepoint.cd/feed/"
+]
+},
+{
+"name": "Matin Infos",
+"url": "https://www.matininfos.net",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.matininfos.net/feed/"
+]
+},
+{
+"name": "Politico",
+"url": "https://beto.cd",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://beto.cd/feed/"
+]
+},
+{
+"name": "Radio-Télévision nationale congolaise",
+"url": "https://rtnc.cd",
+"country": "CD",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://rtnc.cd/feed/"
+]
+},
+{
+"name": "Réveil FM",
+"url": "http://reveil-fm.com",
+"country": "CD",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://reveil-fm.com/feed/"
+]
+},
+{
+"name": "Talents2kin",
+"url": "https://talents2kin.com",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://talents2kin.com/feed/"
+]
+},
+{
+"name": "Times",
+"url": "https://times.cd",
+"country": "CD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://times.cd/index.php/feed/"
+]
+},
+{
+"name": "Journal de Bangui",
+"url": "https://www.journaldebangui.com",
+"country": "CF",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journaldebangui.com/feed/"
+]
+},
+{
+"name": "Radio Ndeke Luka",
+"url": "https://www.radiondekeluka.org",
+"country": "CF",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radiondekeluka.org/feed"
+]
+},
+{
+"name": "Congo Page",
+"url": "http://www.congopage.com",
+"country": "CG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.congopage.com/spip.php?page=backend"
+]
+},
+{
+"name": "DAC E News",
+"url": "http://www.dac-presse.com",
+"country": "CG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.dac-presse.com/feed/"
+]
+},
+{
+"name": "Journal de Brazza",
+"url": "https://www.journaldebrazza.com",
+"country": "CG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journaldebrazza.com/feed/"
+]
+},
+{
+"name": "Les Depeches de Brazzaville",
+"url": "https://www.lesdepechesdebrazzaville.fr",
+"country": "CG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lesdepechesdebrazzaville.fr/rss.xml"
+]
+},
+{
+"name": "Les Echos du Congo Brazzaville",
+"url": "https://lesechos-congobrazza.com",
+"country": "CG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lesechos-congobrazza.com/?format=feed&amp;type=rss"
+]
+},
+{
+"name": "Pages Afrik",
+"url": "https://pagesafrik.info",
+"country": "CG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://pagesafrik.info/feed/"
+]
+},
+{
+"name": "Portal 242",
+"url": "https://www.portail242.info",
+"country": "CG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.portail242.info/feed/"
+]
+},
+{
+"name": "VOX TV",
+"url": "https://www.vox.cg",
+"country": "CG",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.vox.cg/feed/"
+]
+},
+{
+"name": "Abidjan TV",
+"url": "http://abidjantv.net",
+"country": "CI",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://abidjantv.net/feed/"
+]
+},
+{
+"name": "CDI News",
+"url": "https://www.christiandaily.com",
+"country": "CI",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.christiandaily.com/rss.xml"
+]
+},
+{
+"name": "Connection Ivoirienne",
+"url": "https://connectionivoirienne.net",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://connectionivoirienne.net/feed/"
+]
+},
+{
+"name": "Ivoire Actu",
+"url": "https://www.ivoireactu.net",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ivoireactu.net/feed/"
+]
+},
+{
+"name": "Ivoire Matin",
+"url": "http://www.ivoirematin.com",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ivoirematin.com/feed"
+]
+},
+{
+"name": "Ivoire Times",
+"url": "https://ivoiretimes.com",
+"country": "CI",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ivoiretimes.com/feed/"
+]
+},
+{
+"name": "La Depeche d'Abidjan",
+"url": "https://ladepechedabidjan.info",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ladepechedabidjan.info/feed/"
+]
+},
+{
+"name": "Le Banco",
+"url": "https://www.lebanco.net",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lebanco.net/feed/"
+]
+},
+{
+"name": "Le Journal de L'Economie",
+"url": "https://www.lejournaldeleconomie.info",
+"country": "CI",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lejournaldeleconomie.info/feed/"
+]
+},
+{
+"name": "Le Point Sur",
+"url": "https://lepointsur.com",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lepointsur.com/feed"
+]
+},
+{
+"name": "Le Progres",
+"url": "http://leprogres.ci",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://leprogres.ci/feed/"
+]
+},
+{
+"name": "Les Sentinelles d'Abidjan",
+"url": "https://www.lessentinelles.info",
+"country": "CI",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lessentinelles.info/feed/"
+]
+},
+{
+"name": "Nord-Sud",
+"url": "https://www.nordsud.info",
+"country": "CI",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.nordsud.info/feed/"
+]
+},
+{
+"name": "Sport Ivoire",
+"url": "http://www.sport-ivoire.ci",
+"country": "CI",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.sport-ivoire.ci/rss.xml"
+]
+},
+{
+"name": "237 Actu",
+"url": "https://237actu.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://237actu.com/feed/"
+]
+},
+{
+"name": "237 Online",
+"url": "https://www.237online.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.237online.com/feed/"
+]
+},
+{
+"name": "Africa Presse",
+"url": "https://africapresse.com",
+"country": "CM",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://africapresse.com/feed/"
+]
+},
+{
+"name": "Bonaberi",
+"url": "https://www.bonaberi.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bonaberi.com/syndication/rssfeed.php?rid=4&out=rss"
+]
+},
+{
+"name": "Cam Foot",
+"url": "https://www.camfoot.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.camfoot.com/feed"
+]
+},
+{
+"name": "Camer",
+"url": "https://www.camer.be",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.camer.be/rss"
+]
+},
+{
+"name": "Camerfoot Infos",
+"url": "https://camerfoot-infos.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://camerfoot-infos.com/feed/"
+]
+},
+{
+"name": "Cameroon Concord News",
+"url": "https://www.cameroonconcordnews.com",
+"country": "CM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.cameroonconcordnews.com/feed/"
+]
+},
+{
+"name": "Cameroon News Agency",
+"url": "https://cameroonnewsagency.com",
+"country": "CM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://cameroonnewsagency.com/feed/"
+]
+},
+{
+"name": "Cameroon Online",
+"url": "https://www.cameroononline.org",
+"country": "CM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.cameroononline.org/feed/"
+]
+},
+{
+"name": "L'Attaquant",
+"url": "https://www.lattaquant.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lattaquant.com/feed/"
+]
+},
+{
+"name": "La Voix des Decideurs",
+"url": "https://www.lavoixdesdecideurs.biz",
+"country": "CM",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lavoixdesdecideurs.biz/feed/"
+]
+},
+{
+"name": "La Voix du Paysan",
+"url": "https://www.lavoixdupaysan.net",
+"country": "CM",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lavoixdupaysan.net/feed/"
+]
+},
+{
+"name": "Le Bled Parle",
+"url": "https://www.lebledparle.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lebledparle.com/feed/"
+]
+},
+{
+"name": "Mutations",
+"url": "https://betpower.cm",
+"country": "CM",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://betpower.cm/feed/"
+]
+},
+{
+"name": "Yaounde Info",
+"url": "http://yaoundeinfo.com",
+"country": "CM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://yaoundeinfo.com/feed/"
+]
+},
+{
+"name": "A Nação",
+"url": "https://www.anacao.cv",
+"country": "CV",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.anacao.cv/feed/"
+]
+},
+{
+"name": "Expresso das Ilhas",
+"url": "https://expressodasilhas.cv",
+"country": "CV",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://expressodasilhas.cv/rss"
+]
+},
+{
+"name": "Noticias do Norte",
+"url": "https://noticiasdonorte.publ.cv",
+"country": "CV",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://noticiasdonorte.publ.cv/feed/"
+]
+},
+{
+"name": "RecordTV Cabo Verde",
+"url": "https://recordeuropa.com",
+"country": "CV",
+"lang": "pt",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://recordeuropa.com/feed"
+]
+},
+{
+"name": "Rádio Morabeza",
+"url": "https://radiomorabeza.cv",
+"country": "CV",
+"lang": "pt",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radiomorabeza.cv/feed/"
+]
+},
+{
+"name": "Sports Midia",
+"url": "https://sportsmidia.cv",
+"country": "CV",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sportsmidia.cv/feed/"
+]
+},
+{
+"name": "Djib Net",
+"url": "https://www.dahaboo.com",
+"country": "DJ",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.dahaboo.com/feeds/rss.php"
+]
+},
+{
+"name": "La Voix de Djibouti",
+"url": "https://lavoixdedjibouti.info",
+"country": "DJ",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://lavoixdedjibouti.info/feed/"
+]
+},
+{
+"name": "RTD 1",
+"url": "https://rtd.dj",
+"country": "DJ",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://rtd.dj/feed/"
+]
+},
+{
+"name": "Algeria Press Online",
+"url": "https://algeriapressonline.com",
+"country": "DZ",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://algeriapressonline.com/feed/"
+]
+},
+{
+"name": "Algerian 4kids",
+"url": "https://4kids-tv.com",
+"country": "DZ",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://4kids-tv.com/feed/"
+]
+},
+{
+"name": "Algerie Monde Infos",
+"url": "https://www.algeriemondeinfos.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.algeriemondeinfos.com/feed/"
+]
+},
+{
+"name": "Algerie Patriotique",
+"url": "https://algeriepatriotique.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://algeriepatriotique.com/feed/"
+]
+},
+{
+"name": "Algerie Solidaire",
+"url": "http://algeriesolidaire.net",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://algeriesolidaire.net/feed/"
+]
+},
+{
+"name": "Algérie 360",
+"url": "https://www.algerie360.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.algerie360.com/feed/"
+]
+},
+{
+"name": "Algérie-éco",
+"url": "https://algerie-eco.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://algerie-eco.com/feed/"
+]
+},
+{
+"name": "Bejaia News",
+"url": "https://www.bejaia06.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bejaia06.com/feed/"
+]
+},
+{
+"name": "Bel Abbes Info",
+"url": "https://bel-abbes.info",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bel-abbes.info/feed/"
+]
+},
+{
+"name": "Dia-Algérie",
+"url": "https://dia-algerie.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dia-algerie.com/feed/"
+]
+},
+{
+"name": "DZ Foot",
+"url": "https://www.dzfoot.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.dzfoot.com/feed"
+]
+},
+{
+"name": "Dzayer Info",
+"url": "https://dzayerinfo.com",
+"country": "DZ",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dzayerinfo.com/feed/"
+]
+},
+{
+"name": "El Bilad",
+"url": "https://www.elbilad.net",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.elbilad.net/feed"
+]
+},
+{
+"name": "El Khabar",
+"url": "https://www.elkhabar.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.elkhabar.com/feed"
+]
+},
+{
+"name": "Ennahar El Jadid",
+"url": "https://www.ennaharonline.com",
+"country": "DZ",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.ennaharonline.com/feed/"
+]
+},
+{
+"name": "Hebdo Immobilier",
+"url": "https://www.hebdoimmobilier-dz.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.hebdoimmobilier-dz.com/feed/"
+]
+},
+{
+"name": "Jeunesse d'Algérie",
+"url": "https://jeunessedalgerie.dz",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://jeunessedalgerie.dz/feed/"
+]
+},
+{
+"name": "Kabyle",
+"url": "https://kabyle.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kabyle.com/feed"
+]
+},
+{
+"name": "Le Courrier d'Algerie",
+"url": "http://lecourrier-dalgerie.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://lecourrier-dalgerie.com/feed/"
+]
+},
+{
+"name": "Le Jeune Independant",
+"url": "https://www.jeune-independant.net",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.jeune-independant.net/feed/"
+]
+},
+{
+"name": "Le Matin d'Algerie",
+"url": "https://lematindalgerie.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lematindalgerie.com/feed/"
+]
+},
+{
+"name": "Liberte",
+"url": "https://www.liberte-algerie.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.liberte-algerie.com/feed"
+]
+},
+{
+"name": "Observ Algerie",
+"url": "https://observalgerie.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://observalgerie.com/feed/"
+]
+},
+{
+"name": "Planete Sport",
+"url": "https://planetesport.dz",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://planetesport.dz/feed/"
+]
+},
+{
+"name": "Siwel",
+"url": "https://siwel.info",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://siwel.info/feed"
+]
+},
+{
+"name": "Tamurt",
+"url": "https://tamurt.info",
+"country": "DZ",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tamurt.info/feed/"
+]
+},
+{
+"name": "Transaction d'Algerie",
+"url": "https://transactiondalgerie.com",
+"country": "DZ",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://transactiondalgerie.com/feed/"
+]
+},
+{
+"name": "Al Ahali",
+"url": "https://alahalygate.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://alahalygate.com/feed"
+]
+},
+{
+"name": "Al Borsa",
+"url": "https://alborsaanews.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://alborsaanews.com/feed"
+]
+},
+{
+"name": "Al Gomhuria",
+"url": "https://algomhuria.gomhuriaonline.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://algomhuria.gomhuriaonline.com/feed/"
+]
+},
+{
+"name": "Al Jazeera Mubasher",
+"url": "https://www.aljazeera.net",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"
+]
+},
+{
+"name": "Al Nahar",
+"url": "https://www.alnaharegypt.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.alnaharegypt.com/feed/"
+]
+},
+{
+"name": "Al Watan Al Arabi",
+"url": "https://alwatanalarabi.com",
+"country": "EG",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://alwatanalarabi.com/feed/"
+]
+},
+{
+"name": "Al Zaman",
+"url": "https://www.elzmannews.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.elzmannews.com/feed/"
+]
+},
+{
+"name": "Al-Dostor",
+"url": "https://www.dostor.org",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.dostor.org/rss"
+]
+},
+{
+"name": "Arabi 21",
+"url": "https://arabi21.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://arabi21.com/feed/"
+]
+},
+{
+"name": "CBC Sofra",
+"url": "https://cbcsofra.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://cbcsofra.com/feed/"
+]
+},
+{
+"name": "Egypt Daily News",
+"url": "https://egyptdailynews.com",
+"country": "EG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://egyptdailynews.com/feed/"
+]
+},
+{
+"name": "Egyptian Streets",
+"url": "https://egyptianstreets.com",
+"country": "EG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://egyptianstreets.com/feed/"
+]
+},
+{
+"name": "El Balad",
+"url": "https://www.elbalad.news",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.elbalad.news/rss.aspx"
+]
+},
+{
+"name": "El Mostaqbal",
+"url": "https://www.elmostaqbal.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.elmostaqbal.com/feed/"
+]
+},
+{
+"name": "FJ P",
+"url": "https://fj-p.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://fj-p.com/feed/"
+]
+},
+{
+"name": "Le Progres Egyptien",
+"url": "https://www.progres.net.eg",
+"country": "EG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.progres.net.eg/feed/"
+]
+},
+{
+"name": "Misr 5",
+"url": "http://misr5.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://misr5.com/feed/"
+]
+},
+{
+"name": "Misr Day",
+"url": "https://www.misrday.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.misrday.com/rss"
+]
+},
+{
+"name": "Sabah Arabi",
+"url": "https://www.sabaharabi.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.sabaharabi.com/feed"
+]
+},
+{
+"name": "Suez Balady",
+"url": "https://suezbalady.com",
+"country": "EG",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://suezbalady.com/feed/"
+]
+},
+{
+"name": "Veto",
+"url": "https://www.vetogate.com",
+"country": "EG",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.vetogate.com/rss.aspx"
+]
+},
+{
+"name": "Awate",
+"url": "https://awate.com",
+"country": "ER",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://awate.com/feed/"
+]
+},
+{
+"name": "Farajat",
+"url": "https://www.farajat.net",
+"country": "ER",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.farajat.net/ar/feed/"
+]
+},
+{
+"name": "Farajat",
+"url": "https://english.farajat.net",
+"country": "ER",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://english.farajat.net/feed"
+]
+},
+{
+"name": "Meskerem",
+"url": "http://meskerem.net",
+"country": "ER",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://meskerem.net/feed/"
+]
+},
+{
+"name": "Shabait",
+"url": "https://shabait.com",
+"country": "ER",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://shabait.com/feed/"
+]
+},
+{
+"name": "ZENA",
+"url": "https://zenazajel.net",
+"country": "ER",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zenazajel.net/feed/"
+]
+},
+{
+"name": "Ethiopia Insight",
+"url": "https://www.ethiopia-insight.com",
+"country": "ET",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ethiopia-insight.com/feed/"
+]
+},
+{
+"name": "Mereja",
+"url": "https://mereja.com",
+"country": "ET",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mereja.com/index/feed"
+]
+},
+{
+"name": "New Business Ethiopia",
+"url": "https://newbusinessethiopia.com",
+"country": "ET",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://newbusinessethiopia.com/feed/"
+]
+},
+{
+"name": "Ogaden News Agency",
+"url": "https://ogadennet.com",
+"country": "ET",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ogadennet.com/feed/"
+]
+},
+{
+"name": "Direct Infos",
+"url": "https://directinfosgabon.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://directinfosgabon.com/feed/"
+]
+},
+{
+"name": "Gabon Actu",
+"url": "https://gabonactu.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://gabonactu.com/feed/"
+]
+},
+{
+"name": "Gabon Eco",
+"url": "https://gaboneco.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://gaboneco.com/feed/"
+]
+},
+{
+"name": "Gabon Media Time",
+"url": "https://gabonmediatime.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://gabonmediatime.com/feed/"
+]
+},
+{
+"name": "Gabon Press Agency",
+"url": "https://agpgabon.ga",
+"country": "GA",
+"lang": "fr",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://agpgabon.ga/feed/"
+]
+},
+{
+"name": "Gabon Review",
+"url": "http://www.gabonreview.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.gabonreview.com/feed/"
+]
+},
+{
+"name": "Infos Gabon",
+"url": "https://fr.infosgabon.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://fr.infosgabon.com/feed/"
+]
+},
+{
+"name": "Infos Plus Gabon",
+"url": "https://www.infosplusgabon.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.infosplusgabon.com/index.php?format=feed&amp;type=rss"
+]
+},
+{
+"name": "Journal du Gabon",
+"url": "https://www.journaldugabon.com",
+"country": "GA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journaldugabon.com/feed/"
+]
+},
+{
+"name": "L'Union",
+"url": "https://www.union.sonapresse.com",
+"country": "GA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.union.sonapresse.com/rss.xml"
+]
+},
+{
+"name": "A1 radio",
+"url": "https://www.a1radioonline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.a1radioonline.com/feed"
+]
+},
+{
+"name": "abcnewsgh.com",
+"url": "https://abcnewsgh.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://abcnewsgh.com/feed/"
+]
+},
+{
+"name": "Accra Daily Mail",
+"url": "https://theaccradailymail.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://theaccradailymail.com/feed/"
+]
+},
+{
+"name": "Ahotor FM",
+"url": "https://ahotoronline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ahotoronline.com/feed/"
+]
+},
+{
+"name": "Ghana Business News",
+"url": "https://www.ghanabusinessnews.com",
+"country": "GH",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ghanabusinessnews.com/feed/"
+]
+},
+{
+"name": "Ghana Guardian",
+"url": "https://ghanaguardian.com",
+"country": "GH",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ghanaguardian.com/feed/"
+]
+},
+{
+"name": "Ghana MMA",
+"url": "https://www.ghanamma.com",
+"country": "GH",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ghanamma.com/feed/"
+]
+},
+{
+"name": "Ghana Newss",
+"url": "https://ghananewss.com",
+"country": "GH",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ghananewss.com/feed/"
+]
+},
+{
+"name": "Ghana Page",
+"url": "https://www.ghpage.com",
+"country": "GH",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ghpage.com/feed/"
+]
+},
+{
+"name": "Ghana Soccer Net",
+"url": "https://ghanasoccernet.com",
+"country": "GH",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ghanasoccernet.com/rss"
+]
+},
+{
+"name": "GTV",
+"url": "https://www.gbcghanaonline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.gbcghanaonline.com/feed/"
+]
+},
+{
+"name": "Happy FM",
+"url": "https://www.happyghana.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.happyghana.com/feed/"
+]
+},
+{
+"name": "Herald",
+"url": "https://theheraldghana.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://theheraldghana.com/feed/"
+]
+},
+{
+"name": "Max TV",
+"url": "https://max.com.gh",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://max.com.gh/feed/"
+]
+},
+{
+"name": "Metro TV",
+"url": "https://metrotvonline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://metrotvonline.com/feed/"
+]
+},
+{
+"name": "Otec FM",
+"url": "https://otecfmghana.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://otecfmghana.com/feed/"
+]
+},
+{
+"name": "The Finder",
+"url": "https://thefindernews.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thefindernews.com/feed/"
+]
+},
+{
+"name": "The Ghanaian Chronicle",
+"url": "https://thechronicle.com.gh",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thechronicle.com.gh/feed/"
+]
+},
+{
+"name": "The Ghanaian Standard",
+"url": "https://ghstandard.com",
+"country": "GH",
+"lang": "en",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://ghstandard.com/feed/"
+]
+},
+{
+"name": "The Ghanaian Times",
+"url": "https://ghanaiantimes.com.gh",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://ghanaiantimes.com.gh/feed/"
+]
+},
+{
+"name": "The Statesman Newspaper",
+"url": "https://thestatesmanonline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thestatesmanonline.com/feed/"
+]
+},
+{
+"name": "Today",
+"url": "https://www.todaygh.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.todaygh.com/feed/"
+]
+},
+{
+"name": "Top FM",
+"url": "https://topfmonline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://topfmonline.com/feed/"
+]
+},
+{
+"name": "Ultimate FM",
+"url": "https://ultimatefmonline.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ultimatefmonline.com/rss.xml"
+]
+},
+{
+"name": "Zaa Radio",
+"url": "https://zaaghana.com",
+"country": "GH",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://zaaghana.com/feed/"
+]
+},
+{
+"name": "What's On Gambia",
+"url": "https://whatson-gambia.com",
+"country": "GM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://whatson-gambia.com/feed/"
+]
+},
+{
+"name": "Africaguinee",
+"url": "https://www.africaguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.africaguinee.com/feed/"
+]
+},
+{
+"name": "Afrikinfomedias ( Radio et TV)",
+"url": "https://www.afrikinfomedias.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.afrikinfomedias.com/feed/"
+]
+},
+{
+"name": "Conakry Infos",
+"url": "https://conakryinfos.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://conakryinfos.com/feed/"
+]
+},
+{
+"name": "Focus Guinee",
+"url": "http://focusguinee.info",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://focusguinee.info/feed/"
+]
+},
+{
+"name": "Guinean Press Agency",
+"url": "https://agpguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://agpguinee.com/feed/"
+]
+},
+{
+"name": "Guinee 360",
+"url": "https://www.guinee360.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.guinee360.com/feed/"
+]
+},
+{
+"name": "Guinee 7",
+"url": "https://www.guinee7.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.guinee7.com/feed/"
+]
+},
+{
+"name": "Guinee Foot",
+"url": "https://guineefoot.info",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://guineefoot.info/feed/"
+]
+},
+{
+"name": "Guinee Live",
+"url": "https://guineelive.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://guineelive.com/feed/"
+]
+},
+{
+"name": "Guinee Signal",
+"url": "https://www.guineesignal.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.guineesignal.com/feed/"
+]
+},
+{
+"name": "Guinee Time",
+"url": "https://www.guineetime.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.guineetime.com/feed/"
+]
+},
+{
+"name": "Guinée matin",
+"url": "https://guineematin.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://guineematin.com/feed/"
+]
+},
+{
+"name": "Journal de Conakry",
+"url": "https://journaldeconakry.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://journaldeconakry.com/feed/"
+]
+},
+{
+"name": "Kaloum Presse",
+"url": "https://kaloumpresse.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kaloumpresse.com/feed/"
+]
+},
+{
+"name": "Le Jour",
+"url": "https://www.lejourguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lejourguinee.com/feed/"
+]
+},
+{
+"name": "Le Lynx",
+"url": "https://lelynx.net",
+"country": "GN",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://lelynx.net/feed/"
+]
+},
+{
+"name": "Le Projecteur Guinee",
+"url": "https://www.leprojecteurguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.leprojecteurguinee.com/feed/"
+]
+},
+{
+"name": "Le Révélateur 224",
+"url": "https://www.lerevelateur224.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lerevelateur224.com/feed/"
+]
+},
+{
+"name": "Libre Opinion Guinee",
+"url": "https://libreopinionguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://libreopinionguinee.com/feed/"
+]
+},
+{
+"name": "Mediaguinee",
+"url": "https://mediaguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://mediaguinee.com/feed/"
+]
+},
+{
+"name": "Mosaique Guinee",
+"url": "https://mosaiqueguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mosaiqueguinee.com/feed/"
+]
+},
+{
+"name": "Reflet Guinée",
+"url": "https://www.refletguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.refletguinee.com/feed/"
+]
+},
+{
+"name": "Reporter Guinee",
+"url": "https://www.reporterguinee.com",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.reporterguinee.com/feed/"
+]
+},
+{
+"name": "Vision Guinee",
+"url": "https://www.visionguinee.info",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.visionguinee.info/feed/"
+]
+},
+{
+"name": "Ziama",
+"url": "https://www.ziama.info",
+"country": "GN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ziama.info/feed/"
+]
+},
+{
+"name": "Diario Rombe",
+"url": "https://diariorombe.es",
+"country": "GQ",
+"lang": "es",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://diariorombe.es/feed/"
+]
+},
+{
+"name": "Agência de Notícias da Guiné",
+"url": "https://ang.gw",
+"country": "GW",
+"lang": "pt",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://ang.gw/feed/"
+]
+},
+{
+"name": "Conosaba",
+"url": "http://conosaba.blogspot.com",
+"country": "GW",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://conosaba.blogspot.com/feeds/posts/default"
+]
+},
+{
+"name": "Fala de Papgaio",
+"url": "https://faladepapagaio.blogspot.com",
+"country": "GW",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://faladepapagaio.blogspot.com/feeds/posts/default"
+]
+},
+{
+"name": "O Democrata",
+"url": "http://www.odemocratagb.com",
+"country": "GW",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.odemocratagb.com/?feed=rss2"
+]
+},
+{
+"name": "Africa Health TV",
+"url": "http://htvafrica.com",
+"country": "KE",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"http://htvafrica.com/sitemap.rss"
+]
+},
+{
+"name": "Citizen TV",
+"url": "https://citizen.digital",
+"country": "KE",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://citizen.digital/feed.xml"
+]
+},
+{
+"name": "Daily Post",
+"url": "https://www.kenyan-post.com",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.kenyan-post.com/feeds/posts/default"
+]
+},
+{
+"name": "Ghafla",
+"url": "https://www.ghafla.co.ke",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ghafla.co.ke/feed/"
+]
+},
+{
+"name": "Ghetto Radio",
+"url": "https://ghettoradio.co.ke",
+"country": "KE",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ghettoradio.co.ke/feed/"
+]
+},
+{
+"name": "Kenya Today",
+"url": "https://kenya-today.com",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kenya-today.com/feed/"
+]
+},
+{
+"name": "Mwakilishi",
+"url": "https://mwakilishi.com",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mwakilishi.com/content/articles/latest/rss.xml"
+]
+},
+{
+"name": "Nairobi Wire",
+"url": "https://nairobiwire.com",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nairobiwire.com/feed"
+]
+},
+{
+"name": "NTV",
+"url": "https://ntvkenya.co.ke",
+"country": "KE",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ntvkenya.co.ke/feed/"
+]
+},
+{
+"name": "Pulse Kenya",
+"url": "https://www.pulse.co.ke",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.pulse.co.ke/rss-articles.xml"
+]
+},
+{
+"name": "Radio Generation Kenya",
+"url": "https://radiogeneration.co.ke",
+"country": "KE",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radiogeneration.co.ke/rss.xml"
+]
+},
+{
+"name": "Record TV Kenya",
+"url": "https://recordnews.co.ke",
+"country": "KE",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://recordnews.co.ke/feed/"
+]
+},
+{
+"name": "Swahili Today",
+"url": "https://www.todaysw.com",
+"country": "KE",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.todaysw.com/feed/"
+]
+},
+{
+"name": "Comores Infos",
+"url": "https://www.comoresinfos.net",
+"country": "KM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.comoresinfos.net/feed/"
+]
+},
+{
+"name": "Habari Za Comores",
+"url": "https://www.habarizacomores.com",
+"country": "KM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.habarizacomores.com/feeds/posts/default"
+]
+},
+{
+"name": "Le Mohelien",
+"url": "http://lemohelien.com",
+"country": "KM",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://lemohelien.com/feed"
+]
+},
+{
+"name": "Bush Chicken",
+"url": "https://www.bushchicken.com",
+"country": "LR",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bushchicken.com/feed.xml"
+]
+},
+{
+"name": "GNN Liberia",
+"url": "https://gnnliberia.com",
+"country": "LR",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://gnnliberia.com/feed/"
+]
+},
+{
+"name": "Gossip Liberia",
+"url": "https://gossipliberia.com",
+"country": "LR",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://gossipliberia.com/feed/"
+]
+},
+{
+"name": "Smart News Liberia",
+"url": "https://smartnewsliberia.com",
+"country": "LR",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://smartnewsliberia.com/feed/"
+]
+},
+{
+"name": "The Analyst",
+"url": "https://analystliberiaonline.com",
+"country": "LR",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://analystliberiaonline.com/feed/"
+]
+},
+{
+"name": "Lesotho Tribune",
+"url": "https://lesothotribune.co.ls",
+"country": "LS",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lesothotribune.co.ls/feed/"
+]
+},
+{
+"name": "Post",
+"url": "https://www.thepost.co.ls",
+"country": "LS",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.thepost.co.ls/feed/"
+]
+},
+{
+"name": "Public Eye",
+"url": "https://publiceyenews.com",
+"country": "LS",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://publiceyenews.com/feed/"
+]
+},
+{
+"name": "Sunday Express",
+"url": "https://sundayexpress.co.ls",
+"country": "LS",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://sundayexpress.co.ls/?feed=rss2"
+]
+},
+{
+"name": "Akhbar Libya 24",
+"url": "https://akhbarlibya24.net",
+"country": "LY",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://akhbarlibya24.net/feed"
+]
+},
+{
+"name": "Al Nnas",
+"url": "https://alnnas.ly",
+"country": "LY",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://alnnas.ly/feed/"
+]
+},
+{
+"name": "Aljamahiriya TV",
+"url": "https://www.lj-bc.tv",
+"country": "LY",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.lj-bc.tv/feed"
+]
+},
+{
+"name": "Alwatania TV",
+"url": "http://ltv.ly",
+"country": "LY",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"http://ltv.ly/feed/"
+]
+},
+{
+"name": "Ean Libya",
+"url": "https://www.eanlibya.com",
+"country": "LY",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.eanlibya.com/feed/"
+]
+},
+{
+"name": "Fassato News",
+"url": "http://www.fassatonews.net",
+"country": "LY",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.fassatonews.net/feed.xml"
+]
+},
+{
+"name": "February",
+"url": "https://febp.ly",
+"country": "LY",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://febp.ly/feed/"
+]
+},
+{
+"name": "Libya 24",
+"url": "https://libya24.tv",
+"country": "LY",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://libya24.tv/feed/"
+]
+},
+{
+"name": "Libya Al Ahrar TV",
+"url": "https://libyaalahrar.tv",
+"country": "LY",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://libyaalahrar.tv/feed/"
+]
+},
+{
+"name": "Libyan Express",
+"url": "https://www.libyanexpress.com",
+"country": "LY",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.libyanexpress.com/feed/"
+]
+},
+{
+"name": "Agadir 24",
+"url": "https://agadir24.info",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://agadir24.info/feed"
+]
+},
+{
+"name": "Akhbar 7",
+"url": "https://akhbar7.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://akhbar7.ma/feed"
+]
+},
+{
+"name": "Al Ahdath Al Maghribia",
+"url": "http://www.ahdath.info",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://www.ahdath.info/feed/"
+]
+},
+{
+"name": "Al Ikhbaria",
+"url": "https://marrakech7.com",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://marrakech7.com/feed/"
+]
+},
+{
+"name": "Al-Alam",
+"url": "https://www.alalam.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.alalam.ma/xml/syndication.rss"
+]
+},
+{
+"name": "Alakhbar",
+"url": "https://www.alakhbar.press.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.alakhbar.press.ma/feed"
+]
+},
+{
+"name": "Alt Presse",
+"url": "https://altpresse.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://altpresse.com/?feed=rss2"
+]
+},
+{
+"name": "Article 19",
+"url": "https://article19.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://article19.ma/accueil/feed"
+]
+},
+{
+"name": "Atlas Scoop",
+"url": "https://www.atlasscoop.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.atlasscoop.com/feed/"
+]
+},
+{
+"name": "Aujourd'hui Le Maroc",
+"url": "https://aujourdhui.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://aujourdhui.ma/feed"
+]
+},
+{
+"name": "Azilal 24",
+"url": "https://azilal24.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://azilal24.com/feed/"
+]
+},
+{
+"name": "Badil Press",
+"url": "https://badilpress.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://badilpress.com/?feed=rss2"
+]
+},
+{
+"name": "Bayane Marrakech",
+"url": "https://www.bayanemarrakech.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bayanemarrakech.com/feed/"
+]
+},
+{
+"name": "Bilwadeh",
+"url": "https://www.bilwadeh.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bilwadeh.com/feed/"
+]
+},
+{
+"name": "Bladi",
+"url": "https://www.bladi.net",
+"country": "MA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bladi.net/spip.php?page=backend"
+]
+},
+{
+"name": "Bladi Online",
+"url": "https://bladionline.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bladionline.com/feed/"
+]
+},
+{
+"name": "Canal Tetouan",
+"url": "http://canaltetouan.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://canaltetouan.com/feed/"
+]
+},
+{
+"name": "Cawalisse Alyoume",
+"url": "https://www.cawalisse.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.cawalisse.com/feed/"
+]
+},
+{
+"name": "Chtouka Press",
+"url": "https://www.chtoukapress.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.chtoukapress.com/feed/"
+]
+},
+{
+"name": "Dalil Rif",
+"url": "https://dalil-rif.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dalil-rif.com/feed/index.rss"
+]
+},
+{
+"name": "El Jadida Express",
+"url": "https://www.eljadidaexpress.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.eljadidaexpress.ma/feed"
+]
+},
+{
+"name": "Femmes du Maroc",
+"url": "https://femmesdumaroc.com",
+"country": "MA",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://femmesdumaroc.com/feed"
+]
+},
+{
+"name": "Fes 24",
+"url": "http://www.fes24.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.fes24.com/feed/"
+]
+},
+{
+"name": "Fes News",
+"url": "https://fesnews.media",
+"country": "MA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://fesnews.media/feed/"
+]
+},
+{
+"name": "Fes News",
+"url": "https://fesnews.net",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://fesnews.net/feed/"
+]
+},
+{
+"name": "Hala Press",
+"url": "https://halapress.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://halapress.com/feed"
+]
+},
+{
+"name": "Kech 24",
+"url": "https://kech24.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kech24.com/feed"
+]
+},
+{
+"name": "La Nouvelle Tribune",
+"url": "https://lnt.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lnt.ma/feed/"
+]
+},
+{
+"name": "La Tribune de Marrakech",
+"url": "https://latribunedemarrakech.com",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://latribunedemarrakech.com/feed/"
+]
+},
+{
+"name": "La Vie Éco",
+"url": "https://www.lavieeco.com",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lavieeco.com/feed/"
+]
+},
+{
+"name": "Laayoune Now",
+"url": "https://laayounenow.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://laayounenow.com/feed/"
+]
+},
+{
+"name": "Laayoune Online",
+"url": "https://www.laayoune.online",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.laayoune.online/feeds/posts/default"
+]
+},
+{
+"name": "Larache 24",
+"url": "https://larache24.net",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://larache24.net/?feed=rss2"
+]
+},
+{
+"name": "Le Reporter",
+"url": "https://www.lereporter.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lereporter.ma/feed/"
+]
+},
+{
+"name": "Les Eco",
+"url": "https://leseco.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://leseco.ma/feed"
+]
+},
+{
+"name": "Libération",
+"url": "https://libe.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://libe.ma/feed/"
+]
+},
+{
+"name": "Luxe Radio",
+"url": "https://www.luxeradio.ma",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.luxeradio.ma/feed/"
+]
+},
+{
+"name": "Magazan 24",
+"url": "https://mazagan24.com",
+"country": "MA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mazagan24.com/feed/"
+]
+},
+{
+"name": "Magna Bureau",
+"url": "https://magnabureau.space",
+"country": "MA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://magnabureau.space/feed.xml"
+]
+},
+{
+"name": "Marrakech 24",
+"url": "http://www.marrakech24.info",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.marrakech24.info/feed"
+]
+},
+{
+"name": "Marrakech Alaan",
+"url": "https://www.marrakechalaan.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.marrakechalaan.com/feed"
+]
+},
+{
+"name": "Med Radio",
+"url": "https://medradio.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://medradio.ma/feed/"
+]
+},
+{
+"name": "Medina FM",
+"url": "https://medinafm.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://medinafm.ma/rss.xml"
+]
+},
+{
+"name": "Nador 24",
+"url": "https://nador24.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nador24.com/?feed=rss2"
+]
+},
+{
+"name": "Nador City",
+"url": "https://www.nadorcity.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.nadorcity.com/xml/syndication.rss"
+]
+},
+{
+"name": "Oujda City",
+"url": "https://www.oujdacity.net",
+"country": "MA",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.oujdacity.net/feed"
+]
+},
+{
+"name": "Rabat Today",
+"url": "https://rabatoday.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://rabatoday.ma/feed/"
+]
+},
+{
+"name": "Radio Mars",
+"url": "https://radiomars.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radiomars.ma/feed/"
+]
+},
+{
+"name": "Safi Today",
+"url": "https://www.safitoday.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.safitoday.com/feed/"
+]
+},
+{
+"name": "Souss Actualités",
+"url": "https://souss-actualites.com",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://souss-actualites.com/feed/"
+]
+},
+{
+"name": "Tan Tan 24",
+"url": "https://tantan24.net",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tantan24.net/feed/"
+]
+},
+{
+"name": "Tan Tani 24",
+"url": "https://tantani24.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tantani24.ma/feed/"
+]
+},
+{
+"name": "Tanja 7",
+"url": "https://tanja7.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tanja7.com/feed/"
+]
+},
+{
+"name": "Tanja News",
+"url": "https://tanjanews.com",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tanjanews.com/feed"
+]
+},
+{
+"name": "Tel Quel",
+"url": "http://ar.telquel.ma",
+"country": "MA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"http://ar.telquel.ma/feed/"
+]
+},
+{
+"name": "Yabiladi",
+"url": "https://ar.yabiladi.com",
+"country": "MA",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ar.yabiladi.com/rss/"
+]
+},
+{
+"name": "Yabiladi",
+"url": "https://en.yabiladi.com",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://en.yabiladi.com/rss/"
+]
+},
+{
+"name": "Yabiladi",
+"url": "https://www.yabiladi.com",
+"country": "MA",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.yabiladi.com/rss/"
+]
+},
+{
+"name": "Zoom News",
+"url": "https://zoomnews.ma",
+"country": "MA",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zoomnews.ma/feed/"
+]
+},
+{
+"name": "KOLO TV/FM",
+"url": "https://tv.kolo.mg",
+"country": "MG",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://tv.kolo.mg/feed/"
+]
+},
+{
+"name": "L'Express de Madagascar",
+"url": "https://www.lexpress.mg",
+"country": "MG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lexpress.mg/feeds/posts/default"
+]
+},
+{
+"name": "Madagascar Tribune",
+"url": "https://www.madagascar-tribune.com",
+"country": "MG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.madagascar-tribune.com/spip.php?page=backend"
+]
+},
+{
+"name": "News Mada",
+"url": "https://newsmada.com",
+"country": "MG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://newsmada.com/feed/"
+]
+},
+{
+"name": "Tia Tanindrazana",
+"url": "https://www.tiatanindrazana.com",
+"country": "MG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.tiatanindrazana.com/feed/"
+]
+},
+{
+"name": "Bamada",
+"url": "https://bamada.net",
+"country": "ML",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bamada.net/feed"
+]
+},
+{
+"name": "Info Matin",
+"url": "https://info-matin.ml",
+"country": "ML",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://info-matin.ml/feed/"
+]
+},
+{
+"name": "Le Journal du Mali",
+"url": "https://journaldumali.com",
+"country": "ML",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://journaldumali.com/feed/"
+]
+},
+{
+"name": "Mali 24 Info",
+"url": "http://mali24.info",
+"country": "ML",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mali24.info/feed/"
+]
+},
+{
+"name": "Malijet",
+"url": "https://malijet.com",
+"country": "ML",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://malijet.com/rss"
+]
+},
+{
+"name": "Malitribune",
+"url": "https://malitribune.com",
+"country": "ML",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://malitribune.com/feed/"
+]
+},
+{
+"name": "Studio Tamani",
+"url": "https://www.studiotamani.org",
+"country": "ML",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.studiotamani.org/feed"
+]
+},
+{
+"name": "Agence malienne de presse et de publicité",
+"url": "https://amap.ml",
+"country": "MR",
+"lang": "fr",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://amap.ml/feed/"
+]
+},
+{
+"name": "Al Akhbar",
+"url": "https://www.alakhbar.info",
+"country": "MR",
+"lang": "ar",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://www.alakhbar.info/latest/rss/"
+]
+},
+{
+"name": "Al-Tawary",
+"url": "https://tawary.com",
+"country": "MR",
+"lang": "ar",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://tawary.com/feed/"
+]
+},
+{
+"name": "alhaqaiq",
+"url": "https://alhaqaiq.info",
+"country": "MR",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://alhaqaiq.info/feed/"
+]
+},
+{
+"name": "Initiatives News",
+"url": "https://initiativesnews.com",
+"country": "MR",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://initiativesnews.com/feed/"
+]
+},
+{
+"name": "Jannah",
+"url": "https://saharamedias.net",
+"country": "MR",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://saharamedias.net/feed/"
+]
+},
+{
+"name": "Journal Tahalil",
+"url": "https://www.journaltahalil.com",
+"country": "MR",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journaltahalil.com/feed/"
+]
+},
+{
+"name": "Kassataya",
+"url": "https://kassataya.com",
+"country": "MR",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kassataya.com/feed/"
+]
+},
+{
+"name": "L'Authentique (Mauritania)",
+"url": "https://www.lauthentic.info",
+"country": "MR",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lauthentic.info/rss"
+]
+},
+{
+"name": "Le Calame",
+"url": "https://www.lecalame.info",
+"country": "MR",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lecalame.info/?q=rss.xml"
+]
+},
+{
+"name": "Le Quotidien de Nouakchott",
+"url": "https://lequotidien.mr",
+"country": "MR",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://lequotidien.mr/feed/"
+]
+},
+{
+"name": "Mauri Actu",
+"url": "http://mauriactu.info",
+"country": "MR",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://mauriactu.info/ar/rss.xml"
+]
+},
+{
+"name": "Mauritanian Information Agency",
+"url": "https://ami.mr",
+"country": "MR",
+"lang": "ar",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://ami.mr/rss.xml"
+]
+},
+{
+"name": "Points Chauds",
+"url": "https://pointschauds.info",
+"country": "MR",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://pointschauds.info/feed/"
+]
+},
+{
+"name": "Radio Mauritanie",
+"url": "https://www.radiomauritanie.mr",
+"country": "MR",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radiomauritanie.mr/rss.xml"
+]
+},
+{
+"name": "Taqadoum info",
+"url": "https://taqadoum.mr",
+"country": "MR",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://taqadoum.mr/rss.xml"
+]
+},
+{
+"name": "Biz Week",
+"url": "https://www.bizweek.mu",
+"country": "MU",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.bizweek.mu/feed/"
+]
+},
+{
+"name": "Inside News",
+"url": "https://www.inside.news",
+"country": "MU",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.inside.news/feed/"
+]
+},
+{
+"name": "ION News",
+"url": "https://ionnews.mu",
+"country": "MU",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ionnews.mu/feed/"
+]
+},
+{
+"name": "Mauritius News",
+"url": "https://www.mauritiusnews.info",
+"country": "MU",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.mauritiusnews.info/feed/"
+]
+},
+{
+"name": "Mauritius Times",
+"url": "https://www.mauritiustimes.com",
+"country": "MU",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://follow.it/mauritius-times/rss"
+]
+},
+{
+"name": "Star",
+"url": "https://starpress.info",
+"country": "MU",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://starpress.info/feed/"
+]
+},
+{
+"name": "Sunday Times",
+"url": "https://sundaytimesmauritius.com",
+"country": "MU",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://sundaytimesmauritius.com/feed/"
+]
+},
+{
+"name": "Business Malawi",
+"url": "https://www.businessmalawi.com",
+"country": "MW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.businessmalawi.com/feed/"
+]
+},
+{
+"name": "Malawi Freedom Networks",
+"url": "https://malawifreedomnetwork.com",
+"country": "MW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://malawifreedomnetwork.com/feed/"
+]
+},
+{
+"name": "Malawi Voice",
+"url": "https://www.malawivoice.com",
+"country": "MW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.malawivoice.com/feed/"
+]
+},
+{
+"name": "Maravi Express",
+"url": "http://www.maraviexpress.com",
+"country": "MW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.maraviexpress.com/feed/"
+]
+},
+{
+"name": "Maravi Post",
+"url": "http://www.maravipost.com",
+"country": "MW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.maravipost.com/feed/"
+]
+},
+{
+"name": "MBC TV 1",
+"url": "https://mbc.mw",
+"country": "MW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://mbc.mw/feed/"
+]
+},
+{
+"name": "Yoneco FM",
+"url": "https://www.yonecofm.com",
+"country": "MW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.yonecofm.com/index.php/feed/"
+]
+},
+{
+"name": "Canal de Mocambique",
+"url": "https://canal.co.mz",
+"country": "MZ",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://canal.co.mz/feed/"
+]
+},
+{
+"name": "Carta de Mocambique",
+"url": "https://cartamz.com",
+"country": "MZ",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://cartamz.com/feed/"
+]
+},
+{
+"name": "Domingo",
+"url": "http://jornaldomingo.co.mz",
+"country": "MZ",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://jornaldomingo.co.mz/feed/"
+]
+},
+{
+"name": "Infromoz",
+"url": "https://infromoz.com",
+"country": "MZ",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://infromoz.com/feed/"
+]
+},
+{
+"name": "Miramar",
+"url": "https://miramar.co.mz",
+"country": "MZ",
+"lang": "pt",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://miramar.co.mz/feed"
+]
+},
+{
+"name": "Moz News",
+"url": "https://betpower.co.mz",
+"country": "MZ",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://betpower.co.mz/feed/"
+]
+},
+{
+"name": "Portal do Governo",
+"url": "https://portaldogoverno.gov.mz",
+"country": "MZ",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://portaldogoverno.gov.mz/feed/"
+]
+},
+{
+"name": "Savana",
+"url": "https://savana.co.mz",
+"country": "MZ",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://savana.co.mz/?feed=rss2"
+]
+},
+{
+"name": "Zitamar News",
+"url": "https://www.zitamar.com",
+"country": "MZ",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.zitamar.com/rss/"
+]
+},
+{
+"name": "Caprivi Vision",
+"url": "https://www.caprivivision.com",
+"country": "NA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.caprivivision.com/feed/"
+]
+},
+{
+"name": "Informante",
+"url": "https://informante.web.na",
+"country": "NA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://informante.web.na/?feed=rss2"
+]
+},
+{
+"name": "Namibia Daily News",
+"url": "http://namibiadailynews.info",
+"country": "NA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://namibiadailynews.info/feed/"
+]
+},
+{
+"name": "Namibia Economist",
+"url": "https://economist.com.na",
+"country": "NA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://economist.com.na/feed/"
+]
+},
+{
+"name": "Namibia News Digest",
+"url": "https://www.namibianewsdigest.com",
+"country": "NA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.namibianewsdigest.com/feed/"
+]
+},
+{
+"name": "Windhoek Observer",
+"url": "https://observer24.com.na",
+"country": "NA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://observer24.com.na/feed/"
+]
+},
+{
+"name": "Agence Nigérienne de Presse",
+"url": "https://anp.ne",
+"country": "NE",
+"lang": "fr",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://anp.ne/feed/"
+]
+},
+{
+"name": "Air Info",
+"url": "https://airinfoagadez.com",
+"country": "NE",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://airinfoagadez.com/feed/"
+]
+},
+{
+"name": "Journal du Niger",
+"url": "https://www.journalduniger.com",
+"country": "NE",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journalduniger.com/feed/"
+]
+},
+{
+"name": "Le Sahel",
+"url": "https://www.lesahel.org",
+"country": "NE",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.lesahel.org/feed/"
+]
+},
+{
+"name": "Niger Inter",
+"url": "https://www.nigerinter.com",
+"country": "NE",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nigerinter.com/feed/"
+]
+},
+{
+"name": "Tam Tam Info",
+"url": "https://tamtaminfo.com",
+"country": "NE",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tamtaminfo.com/feed/"
+]
+},
+{
+"name": "101.9 – Kpakpando FM, Mbaukwu",
+"url": "https://kpakpandofm.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://kpakpandofm.com.ng/feed/"
+]
+},
+{
+"name": "102.7 NAIJA FM",
+"url": "https://naija102.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://naija102.com/feed/"
+]
+},
+{
+"name": "234Radio",
+"url": "https://234radio.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://234radio.com/feed/"
+]
+},
+{
+"name": "247 U Reports",
+"url": "https://247ureports.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://247ureports.com/feed/"
+]
+},
+{
+"name": "Abuja Inquirer",
+"url": "https://theabujainquirer.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://theabujainquirer.com/feed/"
+]
+},
+{
+"name": "Abuja Times",
+"url": "https://www.theabujatimes.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.theabujatimes.com/rss.xml"
+]
+},
+{
+"name": "ACNN TV",
+"url": "https://acnntv.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://acnntv.com/feed/"
+]
+},
+{
+"name": "Adaba FM",
+"url": "http://adaba889.fm",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"http://adaba889.fm/feed/"
+]
+},
+{
+"name": "Advocate",
+"url": "https://advocatengr.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://advocatengr.com/feed/"
+]
+},
+{
+"name": "African Examiner",
+"url": "https://www.africanexaminer.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.africanexaminer.com/feed/"
+]
+},
+{
+"name": "Aljazirah Nigeria Newspapers",
+"url": "https://aljazirahnews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://aljazirahnews.com/feed/"
+]
+},
+{
+"name": "All Nigeria Soccer",
+"url": "https://www.allnigeriasoccer.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.allnigeriasoccer.com/feed/"
+]
+},
+{
+"name": "Asaba Metro",
+"url": "https://www.asabametro.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.asabametro.com/feed/"
+]
+},
+{
+"name": "Beat 99.9FM Port Harcourt",
+"url": "https://www.thebeat99ph.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.thebeat99ph.com/feed/"
+]
+},
+{
+"name": "Bella Naija",
+"url": "https://www.bellanaija.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.bellanaija.com/feed/"
+]
+},
+{
+"name": "Biz Watch Nigeria",
+"url": "https://bizwatchnigeria.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bizwatchnigeria.ng/feed/"
+]
+},
+{
+"name": "Blaze 91.5FM",
+"url": "https://blaze915fm.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://blaze915fm.com/feed/"
+]
+},
+{
+"name": "Breaking Times",
+"url": "https://www.thebreakingtimes.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thebreakingtimes.com/feed/"
+]
+},
+{
+"name": "Business Day",
+"url": "https://businessday.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://businessday.ng/feed/"
+]
+},
+{
+"name": "Business Hallmark",
+"url": "https://hallmarknews.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://hallmarknews.com/feed/"
+]
+},
+{
+"name": "BVI Channel 1",
+"url": "https://bvichannel1.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bvichannel1.com/feed/"
+]
+},
+{
+"name": "Century Newsfront",
+"url": "https://newsfrontonline.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "newspaper",
+"feeds": [
+"https://newsfrontonline.com.ng/feed/"
+]
+},
+{
+"name": "Chosen TV",
+"url": "https://tlccrm.org",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://tlccrm.org/feed/"
+]
+},
+{
+"name": "CKN Nigeria",
+"url": "https://www.cknnigeria.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://feeds.feedburner.com/cknnigeria/XvjS"
+]
+},
+{
+"name": "Classic 91.1FM",
+"url": "https://classic91.net",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://classic91.net/feed/"
+]
+},
+{
+"name": "CLASSIC FM 97.3",
+"url": "https://classic97.net",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://classic97.net/feed/"
+]
+},
+{
+"name": "Comfort Radio",
+"url": "https://comfort951fm.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://comfort951fm.com/feed/"
+]
+},
+{
+"name": "Complete Sports",
+"url": "https://www.completesports.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.completesports.com/feed/"
+]
+},
+{
+"name": "Core TV News",
+"url": "https://coretvnews.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://coretvnews.com/feed/"
+]
+},
+{
+"name": "Crest FM",
+"url": "https://cresthillsmedia.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://cresthillsmedia.com/feed/"
+]
+},
+{
+"name": "Cross River Watch",
+"url": "http://crossriverwatch.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://crossriverwatch.com/feed/"
+]
+},
+{
+"name": "Daily Champion",
+"url": "https://championnews.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://championnews.com.ng/feed/"
+]
+},
+{
+"name": "Daily Review Online",
+"url": "https://dailyreviewonline-ng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dailyreviewonline-ng.com/feed/"
+]
+},
+{
+"name": "Dockays World",
+"url": "https://www.dockaysworld.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.dockaysworld.com.ng/feed/"
+]
+},
+{
+"name": "Edo Broadcasting Service, Aduwawa",
+"url": "https://ebsng.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ebsng.com/feed/"
+]
+},
+{
+"name": "Eyewitness 101 News",
+"url": "https://eyewitness101.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://eyewitness101.com/feed/"
+]
+},
+{
+"name": "Freedom Radio Nigeria",
+"url": "https://freedomradionig.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://freedomradionig.com/feed/"
+]
+},
+{
+"name": "Galaxy Television",
+"url": "https://www.galaxytvonline.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.galaxytvonline.com/rss"
+]
+},
+{
+"name": "Gist Lover",
+"url": "https://www.gistlover.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.gistlover.com/feed/"
+]
+},
+{
+"name": "GY Online",
+"url": "https://gyonlineng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://gyonlineng.com/feed/"
+]
+},
+{
+"name": "Headlines",
+"url": "https://headlines.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://headlines.ng/feed/"
+]
+},
+{
+"name": "I Get Talk",
+"url": "https://igettalk.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://igettalk.com/feed"
+]
+},
+{
+"name": "Idoma Voice Newspaper",
+"url": "https://idomavoice.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://idomavoice.com/feed/"
+]
+},
+{
+"name": "Igbere TV",
+"url": "https://igberetvnews.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://igberetvnews.com/feed"
+]
+},
+{
+"name": "Ijebu News Xtra",
+"url": "https://ijebunewsxtra.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://ijebunewsxtra.com/feed/"
+]
+},
+{
+"name": "Imo Trumpeta",
+"url": "http://www.imotrumpeta.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.imotrumpeta.com/?feed=rss2"
+]
+},
+{
+"name": "Independent Radio 92.3, Benin City",
+"url": "https://www.itvradiong.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.itvradiong.com/feed/"
+]
+},
+{
+"name": "Info Stride",
+"url": "https://www.theinfostride.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.theinfostride.com/feed/"
+]
+},
+{
+"name": "Information Nigeria",
+"url": "https://www.informationng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.informationng.com/feed"
+]
+},
+{
+"name": "Inside Oyo",
+"url": "https://insideoyo.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://insideoyo.com/feed/"
+]
+},
+{
+"name": "Kano Focus",
+"url": "https://kanofocus.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kanofocus.com/feed/"
+]
+},
+{
+"name": "Kanyi Daily",
+"url": "https://www.kanyidaily.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.kanyidaily.com/feed"
+]
+},
+{
+"name": "Kemi Filani News",
+"url": "https://www.kemifilani.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.kemifilani.ng/feed"
+]
+},
+{
+"name": "Kiss FM",
+"url": "https://kissfm999.media",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://kissfm999.media/feed/"
+]
+},
+{
+"name": "Kogi Reports",
+"url": "https://kogireports.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kogireports.com/feed/"
+]
+},
+{
+"name": "Koko Level",
+"url": "https://kokolevel.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kokolevel.com/feed/"
+]
+},
+{
+"name": "Lagos Television",
+"url": "https://lagostelevision.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://lagostelevision.com/feed/"
+]
+},
+{
+"name": "Latest Nigerian News",
+"url": "https://www.latestnigeriannews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.latestnigeriannews.com/feed/allnews/rss.xml"
+]
+},
+{
+"name": "Legit",
+"url": "https://hausa.legit.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://hausa.legit.ng/rss/all.rss"
+]
+},
+{
+"name": "Linda Ikeji's Blog",
+"url": "https://www.lindaikejisblog.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lindaikejisblog.com/feed"
+]
+},
+{
+"name": "Madonna Radio 93.3FM",
+"url": "https://www.madonnauniversity.edu.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.madonnauniversity.edu.ng/feed/"
+]
+},
+{
+"name": "Media Trust",
+"url": "https://dailytrust.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://dailytrust.com/feed/"
+]
+},
+{
+"name": "Metro Daily Nigeria",
+"url": "https://metrodailyng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://metrodailyng.com/feed/"
+]
+},
+{
+"name": "Metro Watch",
+"url": "https://metrowatchonline.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://metrowatchonline.com/feed/"
+]
+},
+{
+"name": "Naija Log",
+"url": "https://naijalog.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://naijalog.com/feed/"
+]
+},
+{
+"name": "National Accord",
+"url": "https://nationalaccordnewspaper.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://nationalaccordnewspaper.com/feed/"
+]
+},
+{
+"name": "National Daily",
+"url": "https://nationaldailyng.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://nationaldailyng.com/feed/"
+]
+},
+{
+"name": "National Network",
+"url": "https://nationalnetworkonline.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://nationalnetworkonline.com/feed/"
+]
+},
+{
+"name": "National Reformer",
+"url": "https://reformeronline.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://reformeronline.com/feed/"
+]
+},
+{
+"name": "Net",
+"url": "https://thenetng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://thenetng.com/feed/"
+]
+},
+{
+"name": "New Telegraph",
+"url": "https://newtelegraphng.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://newtelegraphng.com/feed/"
+]
+},
+{
+"name": "New Times",
+"url": "https://www.tntnewspress.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tntnewspress.com/feed/"
+]
+},
+{
+"name": "News Agency of Nigeria",
+"url": "https://nannewsngr.com",
+"country": "NG",
+"lang": "en",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://nannewsngr.com/feed/"
+]
+},
+{
+"name": "News Central TV",
+"url": "https://newscentraltv.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://newscentraltv.com/feed/"
+]
+},
+{
+"name": "News Investigators Nigeria",
+"url": "https://newsinvestigatorsng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://newsinvestigatorsng.com/feed/"
+]
+},
+{
+"name": "News Mirror",
+"url": "https://newsmirrorng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.newsmirrorng.com/feed/"
+]
+},
+{
+"name": "News Rescue",
+"url": "https://newsrescue.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://newsrescue.com/feed/"
+]
+},
+{
+"name": "NewswireNGR",
+"url": "https://newswirengr.com",
+"country": "NG",
+"lang": "en",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://newswirengr.com/feed/"
+]
+},
+{
+"name": "Newswriter",
+"url": "https://thenewswriterng.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thenewswriterng.com/feed/"
+]
+},
+{
+"name": "Nigeria Galleria",
+"url": "https://www.nigeriagalleria.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.nigeriagalleria.com/feed/"
+]
+},
+{
+"name": "Nigeria News Network",
+"url": "https://nnn.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nnn.ng/feed"
+]
+},
+{
+"name": "Nigerian Current",
+"url": "https://nigeriancurrent.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nigeriancurrent.com/feed/"
+]
+},
+{
+"name": "Nigerian Eye",
+"url": "https://www.nigerianeye.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.nigerianeye.com/feeds/posts/default"
+]
+},
+{
+"name": "Nigerian News Direct",
+"url": "https://nigeriannewsdirect.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://nigeriannewsdirect.com/feed/"
+]
+},
+{
+"name": "NNU",
+"url": "https://nnu.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nnu.ng/feed/"
+]
+},
+{
+"name": "OGBC FM (90.5FM)",
+"url": "https://ogunradio.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ogunradio.ng/feed/"
+]
+},
+{
+"name": "Ogun State Television",
+"url": "https://ogtv.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ogtv.com.ng/feed/"
+]
+},
+{
+"name": "Okay",
+"url": "https://www.okaynews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.okaynews.com/feed/"
+]
+},
+{
+"name": "Oyo Insight",
+"url": "https://oyoinsight.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://oyoinsight.com/feed/"
+]
+},
+{
+"name": "Paradise News",
+"url": "https://paradisenews.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://paradisenews.ng/feed/"
+]
+},
+{
+"name": "Per Second News",
+"url": "https://persecondnews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://persecondnews.com/feed/"
+]
+},
+{
+"name": "Plateau News Online",
+"url": "https://plateaunewsonline.wordpress.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://plateaunewsonline.wordpress.com/feed/"
+]
+},
+{
+"name": "Point Blank News",
+"url": "https://pointblanknews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://pointblanknews.com/pbn/feed/"
+]
+},
+{
+"name": "Politics Nigeria",
+"url": "https://politicsnigeria.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://politicsnigeria.com/feed/"
+]
+},
+{
+"name": "Port Harcourt Telegraph",
+"url": "https://phctelegraph.info",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://phctelegraph.info/feed/"
+]
+},
+{
+"name": "Premium Times",
+"url": "https://hausa.premiumtimesng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://hausa.premiumtimesng.com/feed"
+]
+},
+{
+"name": "Prompt News Online",
+"url": "https://promptnewsonline.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://promptnewsonline.com/feed/"
+]
+},
+{
+"name": "Puo Reports",
+"url": "https://puoreports.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://puoreports.ng/feed/"
+]
+},
+{
+"name": "Radio Al-Hikmah FM",
+"url": "https://alhikmahuniversity.edu.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://alhikmahuniversity.edu.ng/feed/"
+]
+},
+{
+"name": "Radio Kwara",
+"url": "https://www.radiokwara.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radiokwara.com/?feed=rss2"
+]
+},
+{
+"name": "Radio Lagos",
+"url": "https://radionigerialagos.gov.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radionigerialagos.gov.ng/feed/"
+]
+},
+{
+"name": "Radio Nigeria Ibadan",
+"url": "https://radionigeriaibadan.gov.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radionigeriaibadan.gov.ng/feed/"
+]
+},
+{
+"name": "Radio Nigeria Kaduna",
+"url": "https://www.radionigeriakaduna.gov.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radionigeriakaduna.gov.ng/feed/"
+]
+},
+{
+"name": "Rhythm 93.7 FM Lagos",
+"url": "https://rhythm937.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://rhythm937.com/feed/"
+]
+},
+{
+"name": "Sharp Edge News",
+"url": "https://sharpedgenews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sharpedgenews.com/feed/"
+]
+},
+{
+"name": "Silverbird TV",
+"url": "https://silverbirdtv.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://silverbirdtv.com/feed/"
+]
+},
+{
+"name": "Soundcity TV",
+"url": "https://soundcity.tv",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://soundcity.tv/feed/"
+]
+},
+{
+"name": "Sundiata Post",
+"url": "https://sundiatapost.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sundiatapost.com/feed/"
+]
+},
+{
+"name": "The Authority (newspaper)",
+"url": "https://authorityngr.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://authorityngr.com/feed/"
+]
+},
+{
+"name": "The Beat 99.9 FM",
+"url": "https://thebeat99.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://thebeat99.com/feed/"
+]
+},
+{
+"name": "The Citizen",
+"url": "https://thecitizenng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://thecitizenng.com/feed/"
+]
+},
+{
+"name": "The Eagle Online",
+"url": "https://theeagleonline.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://theeagleonline.com.ng/feed/"
+]
+},
+{
+"name": "The Lagos Review",
+"url": "https://thelagosreview.ng",
+"country": "NG",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://thelagosreview.ng/feed/"
+]
+},
+{
+"name": "The News Chronicle",
+"url": "https://thenews-chronicle.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://thenews-chronicle.com/feed/"
+]
+},
+{
+"name": "The News Journal",
+"url": "http://newsjournal.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://newsjournal.com.ng/feed/"
+]
+},
+{
+"name": "The Nigerian Observer",
+"url": "https://nigerianobservernews.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://nigerianobservernews.com/feed/"
+]
+},
+{
+"name": "The Point",
+"url": "https://www.thepointng.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.thepointng.com/feed/"
+]
+},
+{
+"name": "The Politico",
+"url": "http://thepolitico.com.ng",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://thepolitico.com.ng/feed/"
+]
+},
+{
+"name": "The Port City News",
+"url": "https://theportcitynews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://theportcitynews.com/feed/"
+]
+},
+{
+"name": "The Tide",
+"url": "https://www.thetidenewsonline.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.thetidenewsonline.com/feed/"
+]
+},
+{
+"name": "The Trent",
+"url": "https://www.thetrentonline.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thetrentonline.com/feed/"
+]
+},
+{
+"name": "The Will",
+"url": "https://thewillnews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://thewillnews.com/feed/"
+]
+},
+{
+"name": "The Will",
+"url": "https://thewillnews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://thewillnews.com/feed/"
+]
+},
+{
+"name": "TMY NEWS",
+"url": "https://tmynews.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tmynews.com/feed/"
+]
+},
+{
+"name": "Today 95.1FM Port Harcourt",
+"url": "https://todayfmlive.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://todayfmlive.com/feed/"
+]
+},
+{
+"name": "Tori",
+"url": "https://www.tori.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tori.ng/feed/rss.xml"
+]
+},
+{
+"name": "Trust TV",
+"url": "https://trusttv.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://trusttv.com/feed/"
+]
+},
+{
+"name": "Urban Express News",
+"url": "https://urbanexpresslive.com",
+"country": "NG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://urbanexpresslive.com/feed/"
+]
+},
+{
+"name": "Urhobo Today",
+"url": "https://urhobotoday.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://urhobotoday.com/feed/"
+]
+},
+{
+"name": "Yaba Left",
+"url": "https://www.yabaleftonline.ng",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.yabaleftonline.ng/feed/"
+]
+},
+{
+"name": "You News Ng",
+"url": "http://www.younewsng.com",
+"country": "NG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.younewsng.com/feed/"
+]
+},
+{
+"name": "Africa Biz",
+"url": "http://www.africabiz.link",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.africabiz.link/feed/"
+]
+},
+{
+"name": "Africa Business",
+"url": "https://africabusiness.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africabusiness.com/feed/"
+]
+},
+{
+"name": "Africa Feeds",
+"url": "https://africafeeds.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africafeeds.com/feed/"
+]
+},
+{
+"name": "Africa Global Village",
+"url": "https://www.africaglobalvillage.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.africaglobalvillage.com/feed/"
+]
+},
+{
+"name": "Africa Log",
+"url": "https://africalog.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africalog.com/feed/"
+]
+},
+{
+"name": "Africa News",
+"url": "https://fr.africanews.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://fr.africanews.com/feed/"
+]
+},
+{
+"name": "Africa News",
+"url": "https://www.africanews.it",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.africanews.it/english/feed/"
+]
+},
+{
+"name": "Africa Times",
+"url": "https://africatimes.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africatimes.com/feed/"
+]
+},
+{
+"name": "Africa Top Sports",
+"url": "https://africatopsports.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africatopsports.com/feed/"
+]
+},
+{
+"name": "African Arguments",
+"url": "https://africanarguments.org",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africanarguments.org/feed/"
+]
+},
+{
+"name": "Afrik Foot",
+"url": "https://www.afrik-foot.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.afrik-foot.com/feed"
+]
+},
+{
+"name": "Afrique Asie",
+"url": "https://www.afrique-asie.fr",
+"country": "PAN",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://www.afrique-asie.fr/feed/"
+]
+},
+{
+"name": "Afrique Education",
+"url": "https://www.afriqueeducation.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://www.afriqueeducation.com/feed/"
+]
+},
+{
+"name": "Afrique Midi",
+"url": "https://afriquemidi.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://afriquemidi.com/feed/"
+]
+},
+{
+"name": "Afriquechos",
+"url": "https://afriquechos.ch",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://afriquechos.ch/feed/"
+]
+},
+{
+"name": "Afriquinfos",
+"url": "https://afriquinfos.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://afriquinfos.com/rss.xml"
+]
+},
+{
+"name": "Business Elites Africa",
+"url": "https://businesselitesafrica.com",
+"country": "PAN",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://businesselitesafrica.com/feed/"
+]
+},
+{
+"name": "Ecofin Agency",
+"url": "https://www.ecofinagency.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ecofinagency.com/component/obrss/agency-rss"
+]
+},
+{
+"name": "Forbes Africa",
+"url": "https://www.forbesafrica.com",
+"country": "PAN",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://www.forbesafrica.com/feed.xml"
+]
+},
+{
+"name": "How Africa",
+"url": "https://howafrica.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://howafrica.com/feed/"
+]
+},
+{
+"name": "Ici Cemac",
+"url": "https://www.icicemac.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.icicemac.com/feed/"
+]
+},
+{
+"name": "IZF",
+"url": "https://www.izf.net",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.izf.net/feed/"
+]
+},
+{
+"name": "New African",
+"url": "https://newafricanmagazine.com",
+"country": "PAN",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://newafricanmagazine.com/rss.xml"
+]
+},
+{
+"name": "Oeil d'Afrique",
+"url": "https://oeildafrique.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://oeildafrique.com/feed/"
+]
+},
+{
+"name": "The African Exponent",
+"url": "https://www.africanexponent.com",
+"country": "PAN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.africanexponent.com/rss/"
+]
+},
+{
+"name": "Viv Afrik",
+"url": "https://www.vivafrik.com",
+"country": "PAN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.vivafrik.com/feed"
+]
+},
+{
+"name": "Bwiza",
+"url": "https://english.bwiza.com",
+"country": "RW",
+"lang": "rw",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bwiza.com/feed.xml"
+]
+},
+{
+"name": "Bwiza",
+"url": "https://francais.bwiza.com",
+"country": "RW",
+"lang": "rw",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bwiza.com/feed.xml"
+]
+},
+{
+"name": "Bwiza",
+"url": "https://bwiza.com",
+"country": "RW",
+"lang": "rw",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bwiza.com/feed.xml"
+]
+},
+{
+"name": "Bwiza",
+"url": "https://swahili.bwiza.com",
+"country": "RW",
+"lang": "rw",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bwiza.com/feed.xml"
+]
+},
+{
+"name": "Grand Lacs Hebdo",
+"url": "http://www.rnanews.com",
+"country": "RW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://www.rnanews.com/feed/"
+]
+},
+{
+"name": "Imvaho Nshya",
+"url": "https://imvahonshya.co.rw",
+"country": "RW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://imvahonshya.co.rw/feed/"
+]
+},
+{
+"name": "Intyoza",
+"url": "https://www.intyoza.com",
+"country": "RW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://intyoza.com/feed/"
+]
+},
+{
+"name": "Musabyimana",
+"url": "http://www.musabyimana.net",
+"country": "RW",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.musabyimana.net/feed/"
+]
+},
+{
+"name": "Radio Flash FM Rwanda",
+"url": "https://flash.rw",
+"country": "RW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://flash.rw/feed/"
+]
+},
+{
+"name": "Rushyashya",
+"url": "https://rushyashya.net",
+"country": "RW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://rushyashya.net/feed/"
+]
+},
+{
+"name": "Umuryango",
+"url": "https://umuryango.rw",
+"country": "RW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://umuryango.rw/rss.xml"
+]
+},
+{
+"name": "Umuseke",
+"url": "https://umuseke.rw",
+"country": "RW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://umuseke.rw/feed/"
+]
+},
+{
+"name": "SBC",
+"url": "https://www.sbc.sc",
+"country": "SC",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.sbc.sc/feed/"
+]
+},
+{
+"name": "Al Nilin",
+"url": "https://www.alnilin.com",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.alnilin.com/feed"
+]
+},
+{
+"name": "Al Taghyeer",
+"url": "https://www.altaghyeer.info",
+"country": "SD",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.altaghyeer.info/ar/feed/"
+]
+},
+{
+"name": "Al Ttaher",
+"url": "https://www.alttahrer.com",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.alttahrer.com/feed"
+]
+},
+{
+"name": "Baj News",
+"url": "http://bajnews.net",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bajnews.net/feed/"
+]
+},
+{
+"name": "Kush News",
+"url": "https://kushnews.net",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kushnews.net/feed"
+]
+},
+{
+"name": "Radio Dabanga",
+"url": "https://www.dabangasudan.org",
+"country": "SD",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.dabangasudan.org/ar/feed"
+]
+},
+{
+"name": "Radio Dabanga",
+"url": "https://www.dabangasudan.org",
+"country": "SD",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.dabangasudan.org/ar/feed"
+]
+},
+{
+"name": "Sudan JEM",
+"url": "https://sudanjem.com",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sudanjem.com/feed/"
+]
+},
+{
+"name": "Sudan News Gazette",
+"url": "https://sudannewsgazette.com",
+"country": "SD",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sudannewsgazette.com/feed/"
+]
+},
+{
+"name": "Sudan Times",
+"url": "https://sudantimes.net",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sudantimes.net/?feed=rss2"
+]
+},
+{
+"name": "Sudanile",
+"url": "https://sudanile.com",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sudanile.com/feed/"
+]
+},
+{
+"name": "Tag Press",
+"url": "https://www.tagpress.net",
+"country": "SD",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tagpress.net/feed/"
+]
+},
+{
+"name": "AYV",
+"url": "https://ayvnews.com",
+"country": "SL",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ayvnews.com/feed/"
+]
+},
+{
+"name": "AYV News",
+"url": "https://somis.org",
+"country": "SL",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://somis.org/feed/"
+]
+},
+{
+"name": "Calabash",
+"url": "https://thecalabashnewspaper.com",
+"country": "SL",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thecalabashnewspaper.com/feed"
+]
+},
+{
+"name": "Cocorioko",
+"url": "https://cocorioko.net",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://cocorioko.net/feed/"
+]
+},
+{
+"name": "Critique Echo Newspaper",
+"url": "http://www.critiqueecho.com",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.critiqueecho.com/feed/"
+]
+},
+{
+"name": "Football Sierra Leone",
+"url": "https://footballsierraleone.com",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://footballsierraleone.com/feed/"
+]
+},
+{
+"name": "Sierra Leone Press",
+"url": "https://www.sierraleonepress.com",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.sierraleonepress.com/feed/"
+]
+},
+{
+"name": "Sierra Leone Telegraph",
+"url": "https://www.thesierraleonetelegraph.com",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thesierraleonetelegraph.com/feed/"
+]
+},
+{
+"name": "Sierraleo News",
+"url": "https://sierraleonews.com",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://sierraleonews.com/feed/"
+]
+},
+{
+"name": "Statehouse",
+"url": "https://statehouse.gov.sl",
+"country": "SL",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://statehouse.gov.sl/feed/"
+]
+},
+{
+"name": "Actu Sen",
+"url": "https://actusen.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://actusen.sn/feed/"
+]
+},
+{
+"name": "Baol Times",
+"url": "https://baoltimes.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://baoltimes.com/rss.xml"
+]
+},
+{
+"name": "Business 221",
+"url": "https://business221.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://business221.com/feed/"
+]
+},
+{
+"name": "Dakar Info",
+"url": "https://dakarinfo.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dakarinfo.net/feed/"
+]
+},
+{
+"name": "Dakar Matin",
+"url": "https://dakarmatin.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dakarmatin.com/feed"
+]
+},
+{
+"name": "Dakar Midi",
+"url": "https://dakarmidi.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dakarmidi.net/feed/"
+]
+},
+{
+"name": "Direct Actu",
+"url": "https://directactu.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://directactu.net/feed/"
+]
+},
+{
+"name": "Enquete Plus",
+"url": "https://www.enqueteplus.com",
+"country": "SN",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.enqueteplus.com/rss.xml"
+]
+},
+{
+"name": "Home View Senegal",
+"url": "https://dekkbi.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dekkbi.com/?feed=rss2"
+]
+},
+{
+"name": "Journal du Senegal",
+"url": "https://www.journaldusenegal.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.journaldusenegal.com/feed/"
+]
+},
+{
+"name": "Kewoulo",
+"url": "https://kewoulo.info",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kewoulo.info/feed/"
+]
+},
+{
+"name": "L'Actu Acho",
+"url": "https://www.lactuacho.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lactuacho.com/feed/"
+]
+},
+{
+"name": "L'Essentiel",
+"url": "https://www.lessentiel.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lessentiel.sn/xml/syndication.rss"
+]
+},
+{
+"name": "La Vie Senegalaise",
+"url": "https://laviesenegalaise.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://laviesenegalaise.com/feed/"
+]
+},
+{
+"name": "Le Quotidien",
+"url": "http://lequotidien.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lequotidien.sn/feed/"
+]
+},
+{
+"name": "Le Ral",
+"url": "https://www.leral.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.leral.net/xml/syndication.rss"
+]
+},
+{
+"name": "Le Rufisquois",
+"url": "http://lerufisquois.info",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lerufisquois.info/feed/"
+]
+},
+{
+"name": "Lejecos",
+"url": "https://www.lejecos.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.lejecos.com/xml/syndication.rss"
+]
+},
+{
+"name": "Mbour TV",
+"url": "http://mbourtv.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://mbourtv.net/feed/"
+]
+},
+{
+"name": "Media Vingt Huit",
+"url": "https://www.media28.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.media28.net/feed"
+]
+},
+{
+"name": "Ndar Info",
+"url": "https://www.ndarinfo.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.ndarinfo.com/xml/syndication.rss"
+]
+},
+{
+"name": "Press Afrik",
+"url": "https://www.pressafrik.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.pressafrik.com/xml/syndication.rss"
+]
+},
+{
+"name": "Prestige Thies",
+"url": "http://prestigethies.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://prestigethies.com/feed/"
+]
+},
+{
+"name": "Pulse Senegal",
+"url": "https://www.pulse.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.pulse.sn/rss-articles.xml"
+]
+},
+{
+"name": "Radio Dakar Internationale",
+"url": "http://www.radiodakarinternationale.com",
+"country": "SN",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radiodakarinternationale.com/feed/"
+]
+},
+{
+"name": "Rewmi",
+"url": "https://www.rewmi.com",
+"country": "SN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.rewmi.com/feed/"
+]
+},
+{
+"name": "Saloum Actu",
+"url": "https://saloumactu.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://saloumactu.com/feed/"
+]
+},
+{
+"name": "Scoops de Ziguinchor",
+"url": "https://scoopsdeziguinchor.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://scoopsdeziguinchor.com/feed/"
+]
+},
+{
+"name": "Sen 24 Heures",
+"url": "https://dakar92.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dakar92.com/feed/"
+]
+},
+{
+"name": "Sene Direct",
+"url": "https://senedirect.tv",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://senedirect.tv/feed/"
+]
+},
+{
+"name": "Sene News",
+"url": "https://www.senenews.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.senenews.com/feed"
+]
+},
+{
+"name": "Senegal 7",
+"url": "https://senegal7.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://senegal7.com/feed/"
+]
+},
+{
+"name": "Senegal Infos",
+"url": "https://senegalinfos.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://senegalinfos.com/feed.xml"
+]
+},
+{
+"name": "Senetoile",
+"url": "https://senetoile.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://senetoile.net/feed"
+]
+},
+{
+"name": "Senorama",
+"url": "https://www.senorama.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.senorama.com/feed/"
+]
+},
+{
+"name": "Siweul",
+"url": "https://www.siweul.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.siweul.net/feed/"
+]
+},
+{
+"name": "Social Net Link",
+"url": "https://www.socialnetlink.org",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.socialnetlink.org/feed/"
+]
+},
+{
+"name": "Sport 221",
+"url": "https://www.sport221.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.sport221.com/xml/syndication.rss"
+]
+},
+{
+"name": "Tamba Actu 1",
+"url": "https://tambaactu1.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tambaactu1.com/feed/"
+]
+},
+{
+"name": "Tambacounda Info",
+"url": "https://www.tambacounda.info",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tambacounda.info/feed/"
+]
+},
+{
+"name": "Teranga News",
+"url": "https://teranganews.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://teranganews.sn/feed/"
+]
+},
+{
+"name": "Thies 24",
+"url": "https://www.thies24.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thies24.com/feed/"
+]
+},
+{
+"name": "Thies Info",
+"url": "https://www.thiesinfo.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thiesinfo.com/xml/syndication.rss"
+]
+},
+{
+"name": "Thies Vision",
+"url": "https://www.thiesvision.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thiesvision.com/feed/"
+]
+},
+{
+"name": "Top News",
+"url": "https://www.topnews.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.topnews.sn/feed/"
+]
+},
+{
+"name": "Tukki",
+"url": "https://tukki.org",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tukki.org/feed/"
+]
+},
+{
+"name": "VIP Peoples",
+"url": "https://www.vipeoples.net",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.vipeoples.net/xml/syndication.rss"
+]
+},
+{
+"name": "West Africa Democracy Radio",
+"url": "https://wadr.org",
+"country": "SN",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://wadr.org/feed/"
+]
+},
+{
+"name": "WIW Sport",
+"url": "https://wiwsport.com",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://wiwsport.com/feed/"
+]
+},
+{
+"name": "Xalima",
+"url": "https://xalimasn.com",
+"country": "SN",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://xalimasn.com/feed/"
+]
+},
+{
+"name": "Xibaaru",
+"url": "https://www.xibaaru.sn",
+"country": "SN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.xibaaru.sn/feed/"
+]
+},
+{
+"name": "All Banaadir",
+"url": "https://www.allbanaadir.org",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.allbanaadir.org/feed/"
+]
+},
+{
+"name": "All Sanaag",
+"url": "https://allsanaag.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://allsanaag.com/feed/"
+]
+},
+{
+"name": "Caasimada",
+"url": "https://www.caasimada.net",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.caasimada.net/feed/"
+]
+},
+{
+"name": "Dayniile",
+"url": "https://dayniiile.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dayniiile.com/feed/"
+]
+},
+{
+"name": "Goobjoog",
+"url": "https://en.goobjoog.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://en.goobjoog.com/feed/"
+]
+},
+{
+"name": "Mudug 24",
+"url": "https://mudug24.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mudug24.com/feed/"
+]
+},
+{
+"name": "Puntland Post",
+"url": "https://puntlandpost.net",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://puntlandpost.net/feed/"
+]
+},
+{
+"name": "Qaran News",
+"url": "https://qarannews.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://qarannews.com/feed/"
+]
+},
+{
+"name": "Radio Daljir",
+"url": "https://daljir.com",
+"country": "SO",
+"lang": "so",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://daljir.com/feed/"
+]
+},
+{
+"name": "Radio Ergo",
+"url": "https://radioergo.org",
+"country": "SO",
+"lang": "so",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radioergo.org/feed/"
+]
+},
+{
+"name": "Radio Galgaduud",
+"url": "http://radiogalgaduud.com",
+"country": "SO",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radiogalgaduud.com/feed/"
+]
+},
+{
+"name": "Radio Simba",
+"url": "http://www.simbanews.net",
+"country": "SO",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"http://www.simbanews.net/feed/"
+]
+},
+{
+"name": "Somaliland Standard",
+"url": "https://www.somalilandstandard.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.somalilandstandard.com/feed/"
+]
+},
+{
+"name": "Wardheer News",
+"url": "https://wardheernews.com",
+"country": "SO",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://wardheernews.com/feed/"
+]
+},
+{
+"name": "Jornal Tropical",
+"url": "https://www.jornaltropical.st",
+"country": "ST",
+"lang": "pt",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.jornaltropical.st/feed/"
+]
+},
+{
+"name": "Radio Nacional de Sao Tome e",
+"url": "https://rnstp.st",
+"country": "ST",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://rnstp.st/feed/"
+]
+},
+{
+"name": "Téla Nón",
+"url": "https://www.telanon.info",
+"country": "ST",
+"lang": "pt",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.telanon.info/feed/"
+]
+},
+{
+"name": "Al Wihda",
+"url": "https://www.alwihdainfo.com",
+"country": "TD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.alwihdainfo.com/rss/"
+]
+},
+{
+"name": "Journal du Tchad",
+"url": "https://journaldutchad.com",
+"country": "TD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://journaldutchad.com/feed/"
+]
+},
+{
+"name": "Le Ndjam Post",
+"url": "https://lendjampost.com",
+"country": "TD",
+"lang": "fr",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://lendjampost.com/feed/"
+]
+},
+{
+"name": "Le Pays",
+"url": "http://www.lepaystchad.com",
+"country": "TD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://www.lepaystchad.com/feed/"
+]
+},
+{
+"name": "Tchad Anthropus",
+"url": "https://www.letchadanthropus-tribune.com",
+"country": "TD",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.letchadanthropus-tribune.com/feed/"
+]
+},
+{
+"name": "27 Avril",
+"url": "https://www.27avril.com",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.27avril.com/feed"
+]
+},
+{
+"name": "Emergence Togo",
+"url": "https://www.emergence-togo.com",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.emergence-togo.com/feed/"
+]
+},
+{
+"name": "Focus Infos",
+"url": "https://focusinfos.tg",
+"country": "TG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://focusinfos.tg/feed/"
+]
+},
+{
+"name": "Forum de la Semaine",
+"url": "https://forumdelasemaine.tg",
+"country": "TG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://forumdelasemaine.tg/feed/"
+]
+},
+{
+"name": "Geek Otaku",
+"url": "https://geek-otaku.com",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://geek-otaku.com/feed/"
+]
+},
+{
+"name": "Ici Lome",
+"url": "https://icilome.com",
+"country": "TG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://icilome.com/feed/"
+]
+},
+{
+"name": "Le Temps",
+"url": "https://letempstg.com",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://letempstg.com/feed/"
+]
+},
+{
+"name": "Savoir News",
+"url": "https://savoirnews.net",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://savoirnews.net/feed/"
+]
+},
+{
+"name": "Togo - Presse",
+"url": "https://togopresse.tg",
+"country": "TG",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://togopresse.tg/feed/"
+]
+},
+{
+"name": "Togo Actualite",
+"url": "https://togoactualite.com",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://togoactualite.com/feed/"
+]
+},
+{
+"name": "Togo Times",
+"url": "https://togotimes.info",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://togotimes.info/feed/"
+]
+},
+{
+"name": "Togo Top News",
+"url": "https://togotopnews.tg",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://togotopnews.tg/feed/"
+]
+},
+{
+"name": "Togo Web",
+"url": "https://togoweb.net",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://togoweb.net/feed/"
+]
+},
+{
+"name": "Togolais",
+"url": "https://www.togolais.info",
+"country": "TG",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.togolais.info/feed/"
+]
+},
+{
+"name": "Togolese Press Agency",
+"url": "https://atop.tg",
+"country": "TG",
+"lang": "fr",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://atop.tg/feed/"
+]
+},
+{
+"name": "African Manager",
+"url": "https://africanmanager.com",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africanmanager.com/feed/"
+]
+},
+{
+"name": "Al Chourouk",
+"url": "https://www.alchourouk.com",
+"country": "TN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.alchourouk.com/rss"
+]
+},
+{
+"name": "Al Janoubia TV",
+"url": "https://ar.aljanoubiyatv.net",
+"country": "TN",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ar.aljanoubiyatv.net/feed/"
+]
+},
+{
+"name": "Al-Massaa",
+"url": "https://lesoir.tn",
+"country": "TN",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lesoir.tn/rss.xml"
+]
+},
+{
+"name": "Assabah News",
+"url": "https://www.assabahnews.tn",
+"country": "TN",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.assabahnews.tn/feed/"
+]
+},
+{
+"name": "Assarih",
+"url": "https://assarih.com",
+"country": "TN",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://assarih.com/feed/"
+]
+},
+{
+"name": "Awttar",
+"url": "https://www.awttar.com",
+"country": "TN",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.awttar.com/feed/"
+]
+},
+{
+"name": "Babnet Tunisie",
+"url": "https://www.babnet.net",
+"country": "TN",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.babnet.net/feed.php"
+]
+},
+{
+"name": "Diwan FM",
+"url": "https://diwanfm.net",
+"country": "TN",
+"lang": "fr",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://diwanfm.net/feed"
+]
+},
+{
+"name": "Espace Manager",
+"url": "https://espacemanager.com",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://espacemanager.com/feed/"
+]
+},
+{
+"name": "Essahafa",
+"url": "https://www.essahafa.tn",
+"country": "TN",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.essahafa.tn/feed/"
+]
+},
+{
+"name": "Infos Foot",
+"url": "https://www.infosfoot.net",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.infosfoot.net/feed/"
+]
+},
+{
+"name": "Journaliste Sfaxien",
+"url": "https://journalistesfaxien.tn",
+"country": "TN",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://journalistesfaxien.tn/feed/"
+]
+},
+{
+"name": "Kawarji",
+"url": "https://www.kawarji.com",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.kawarji.com/rss"
+]
+},
+{
+"name": "L'Expert",
+"url": "https://lexpertjournal.net",
+"country": "TN",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lexpertjournal.net/feed/"
+]
+},
+{
+"name": "L'Économiste maghrébin",
+"url": "https://www.leconomistemaghrebin.com",
+"country": "TN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.leconomistemaghrebin.com/feed/"
+]
+},
+{
+"name": "Le Maghreb",
+"url": "https://ar.lemaghreb.tn",
+"country": "TN",
+"lang": "ar",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://ar.lemaghreb.tn/index.php?format=feed&type=rss"
+]
+},
+{
+"name": "Le Manager",
+"url": "https://lemanager.tn",
+"country": "TN",
+"lang": "fr",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://lemanager.tn/feed/"
+]
+},
+{
+"name": "Le Temps",
+"url": "https://letemps.news",
+"country": "TN",
+"lang": "fr",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://letemps.news/feed/"
+]
+},
+{
+"name": "Leaders",
+"url": "https://ar.leaders.com.tn",
+"country": "TN",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://ar.leaders.com.tn/rss"
+]
+},
+{
+"name": "Leaders",
+"url": "https://leaders.com.tn",
+"country": "TN",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://leaders.com.tn/rss"
+]
+},
+{
+"name": "Legal Agenda",
+"url": "https://legal-agenda.com",
+"country": "TN",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://legal-agenda.com/feed/"
+]
+},
+{
+"name": "Mosaïque FM",
+"url": "https://www.mosaiquefm.net",
+"country": "TN",
+"lang": "ar",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.mosaiquefm.net/rss"
+]
+},
+{
+"name": "Nawaat",
+"url": "https://nawaat.org",
+"country": "TN",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://nawaat.org/feed/"
+]
+},
+{
+"name": "Tuni Gate",
+"url": "https://tunigate.net",
+"country": "TN",
+"lang": "ar",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tunigate.net/feed/"
+]
+},
+{
+"name": "Tunis Webdo",
+"url": "https://www.webdo.tn",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.webdo.tn/fr/feed/"
+]
+},
+{
+"name": "Tuniscope",
+"url": "https://www.tuniscope.com",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tuniscope.com/no_cache/rss.php"
+]
+},
+{
+"name": "Tunisie Focus",
+"url": "http://www.tunisiefocus.com",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tunisiefocus.com/feed/"
+]
+},
+{
+"name": "Tunisie Telegraph",
+"url": "https://tunisie-telegraph.com",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tunisie-telegraph.com/feed/"
+]
+},
+{
+"name": "Tunisien",
+"url": "https://www.tunisien.tn",
+"country": "TN",
+"lang": "fr",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.tunisien.tn/feed"
+]
+},
+{
+"name": "Global Publishers",
+"url": "https://globalpublishers.co.tz",
+"country": "TZ",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://globalpublishers.co.tz/feed/"
+]
+},
+{
+"name": "Habari Leo",
+"url": "https://habarileo.co.tz",
+"country": "TZ",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://habarileo.co.tz/feed/"
+]
+},
+{
+"name": "Independent Television",
+"url": "https://www.itv.co.tz",
+"country": "TZ",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.itv.co.tz/rss.xml"
+]
+},
+{
+"name": "Jamhuri",
+"url": "https://www.jamhurimedia.co.tz",
+"country": "TZ",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.jamhurimedia.co.tz/feed/"
+]
+},
+{
+"name": "100.2 Galaxy FM",
+"url": "https://www.galaxyfm.co.ug",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.galaxyfm.co.ug/feed/"
+]
+},
+{
+"name": "256 Business News",
+"url": "https://www.256businessnews.com",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.256businessnews.com/feed/"
+]
+},
+{
+"name": "88.2 Sanyu FM",
+"url": "https://sanyufm.com",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://sanyufm.com/feed/"
+]
+},
+{
+"name": "Big Eye",
+"url": "https://bigeye.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://bigeye.ug/feed/"
+]
+},
+{
+"name": "Daily Post",
+"url": "https://dailypost.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://dailypost.ug/feed/"
+]
+},
+{
+"name": "Eagle Online",
+"url": "https://eagle.co.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://eagle.co.ug/feed/"
+]
+},
+{
+"name": "Edge",
+"url": "https://edge.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://edge.ug/feed/"
+]
+},
+{
+"name": "Flash Uganda Media",
+"url": "https://flashugnews.com",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://flashugnews.com/feed/"
+]
+},
+{
+"name": "Grapevine",
+"url": "https://www.thegrapevine.co.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.thegrapevine.co.ug/feed/"
+]
+},
+{
+"name": "Jubilee Radio",
+"url": "https://jubileeradiouganda.com",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://jubileeradiouganda.com/feed/"
+]
+},
+{
+"name": "Kampala Sun",
+"url": "https://thotchicks.com",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thotchicks.com/feed/"
+]
+},
+{
+"name": "Kawowo Sports",
+"url": "https://kawowo.com",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kawowo.com/feed/"
+]
+},
+{
+"name": "Kfm",
+"url": "https://www.kfm.co.ug",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.kfm.co.ug/feed/"
+]
+},
+{
+"name": "Matooke Republic",
+"url": "https://www.matookerepublic.com",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.matookerepublic.com/feed/"
+]
+},
+{
+"name": "Newslex Point",
+"url": "https://newslexpoint.com",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://newslexpoint.com/feed/"
+]
+},
+{
+"name": "Pulse",
+"url": "https://www.pulselive.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.pulselive.ug/feed/"
+]
+},
+{
+"name": "Radio Rukungiri",
+"url": "https://radiorukungiri.co.ug",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://radiorukungiri.co.ug/feed/"
+]
+},
+{
+"name": "Radio Sapientia 94.4 FM",
+"url": "https://www.radiosapientia.com",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radiosapientia.com/feed/"
+]
+},
+{
+"name": "Radio Simba",
+"url": "https://www.radiosimba.ug",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.radiosimba.ug/feed/"
+]
+},
+{
+"name": "Scoop",
+"url": "https://www.sqoop.co.ug",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.sqoop.co.ug/feed"
+]
+},
+{
+"name": "Spy",
+"url": "http://www.spyuganda.com",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.spyuganda.com/feed/"
+]
+},
+{
+"name": "Uganda Broadcasting Corporation",
+"url": "https://ubc.go.ug",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://ubc.go.ug/feed/"
+]
+},
+{
+"name": "URN",
+"url": "https://ugandaradionetwork.com",
+"country": "UG",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://ugandaradionetwork.com/s/feed/"
+]
+},
+{
+"name": "Watchdog News",
+"url": "https://www.watchdoguganda.com",
+"country": "UG",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.watchdoguganda.com/feed"
+]
+},
+{
+"name": "African Climate Wire",
+"url": "https://africanclimatewire.org",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://africanclimatewire.org/feed/"
+]
+},
+{
+"name": "African News Agency",
+"url": "https://africannewsagency.com",
+"country": "ZA",
+"lang": "en",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://africannewsagency.com/feed/"
+]
+},
+{
+"name": "African Reporter",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Alberton Record",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Alex News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Ballito",
+"url": "https://theballitomagazine.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://theballitomagazine.co.za/feed.xml"
+]
+},
+{
+"name": "Bedfordview Edenvale News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Benoni City Times",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Berea Mail",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Biz News",
+"url": "https://www.biznews.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.biznews.com/stories.rss"
+]
+},
+{
+"name": "Boksburg Advertiser",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Bosveld Review",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Brakpan Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Briefly",
+"url": "https://briefly.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://briefly.co.za/rss/all.rss"
+]
+},
+{
+"name": "Bulletin",
+"url": "https://thebulletin.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thebulletin.co.za/feed/"
+]
+},
+{
+"name": "Bush Radio",
+"url": "https://bushradio.wordpress.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://bushradio.wordpress.com/feed/"
+]
+},
+{
+"name": "Business Insider",
+"url": "https://www.businessinsider.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://feeds.businessinsider.com/custom/all"
+]
+},
+{
+"name": "Cape Argus",
+"url": "https://capeargus.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://capeargus.co.za/rss/"
+]
+},
+{
+"name": "Cape Business News",
+"url": "https://cbn.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://cbn.co.za/feed/"
+]
+},
+{
+"name": "Cape Town Etc",
+"url": "https://www.capetownetc.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.capetownetc.com/feed/"
+]
+},
+{
+"name": "Cape Town Magazine",
+"url": "https://www.capetownmagazine.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.capetownmagazine.com/rss"
+]
+},
+{
+"name": "Capricorn Voice",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Carletonville Fochville Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Celeb Gossip",
+"url": "https://www.celebgossip.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.celebgossip.co.za/feed"
+]
+},
+{
+"name": "Centurion Rekord",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Centurion Sun",
+"url": "http://nismedia.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://nismedia.co.za/feed/"
+]
+},
+{
+"name": "Channel Africa",
+"url": "https://www.channelafrica.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.channelafrica.co.za/channelafrica/feed/"
+]
+},
+{
+"name": "Chatsworth Rising Sun",
+"url": "https://risingsunnewspapers.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://risingsunnewspapers.co.za/feed/"
+]
+},
+{
+"name": "City Buzz",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "City Press",
+"url": "https://www.news24.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
+]
+},
+{
+"name": "City Press",
+"url": "https://www.news24.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
+]
+},
+{
+"name": "Comaro Chronicle",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Corridor Gazette",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Daily Voice",
+"url": "https://dailyvoice.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://dailyvoice.co.za/rss/"
+]
+},
+{
+"name": "De Kat",
+"url": "https://dekat.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://dekat.co.za/feed/"
+]
+},
+{
+"name": "DFA",
+"url": "https://dfa.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://dfa.co.za/atom/"
+]
+},
+{
+"name": "Die Kwevoel",
+"url": "https://www.kwevoel.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.kwevoel.co.za/feed/"
+]
+},
+{
+"name": "Die Matie",
+"url": "https://diematie.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://diematie.com/feed/"
+]
+},
+{
+"name": "Die Pos",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Dispatch",
+"url": "https://dailydispatch.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://dailydispatch.co.za/atom/"
+]
+},
+{
+"name": "DN",
+"url": "https://theumhlangamagazine.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://theumhlangamagazine.co.za/feed.xml"
+]
+},
+{
+"name": "Drum",
+"url": "https://www.news24.com",
+"country": "ZA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
+]
+},
+{
+"name": "Edge",
+"url": "https://www.edgenews.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.edgenews.co.za/feed/"
+]
+},
+{
+"name": "eExtra",
+"url": "https://www.etv.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.etv.co.za/rss.xml"
+]
+},
+{
+"name": "Ekurhuleni News",
+"url": "https://ekurhuleninews.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://ekurhuleninews.co.za/feed/"
+]
+},
+{
+"name": "Fin24",
+"url": "https://www.news24.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
+]
+},
+{
+"name": "Financial Mail",
+"url": "http://www.fm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"http://www.fm.co.za/atom/"
+]
+},
+{
+"name": "Fine Music Radio",
+"url": "https://www.fmr.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.fmr.co.za/about-me/feed/"
+]
+},
+{
+"name": "Fourways Review",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Franschhoek Life",
+"url": "https://lifebrands.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://lifebrands.co.za/feed"
+]
+},
+{
+"name": "Franschhoek Tatler",
+"url": "https://www.franschhoektatler.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.franschhoektatler.co.za/feed"
+]
+},
+{
+"name": "Gauteng News",
+"url": "https://gautengnews.net",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://gautengnews.net/feed/"
+]
+},
+{
+"name": "George Herald",
+"url": "https://www.georgeherald.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.georgeherald.com/feed"
+]
+},
+{
+"name": "Germiston City News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Go! & Express",
+"url": "https://goexpress.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://goexpress.co.za/atom/"
+]
+},
+{
+"name": "Good Hope FM",
+"url": "https://www.goodhopefm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.goodhopefm.co.za/goodhopefm/feed/"
+]
+},
+{
+"name": "Grocott's Mail",
+"url": "https://grocotts.ru.ac.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://grocotts.ru.ac.za/feed/"
+]
+},
+{
+"name": "Hazyview Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Heart 104.9 FM",
+"url": "https://heartfm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://heartfm.co.za/feed/"
+]
+},
+{
+"name": "Heidelberg Nigel Heraut",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Heilbron Herald",
+"url": "http://www.heilbronherald.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"http://www.heilbronherald.co.za/feed/"
+]
+},
+{
+"name": "Herald",
+"url": "https://theherald.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://theherald.co.za/atom/"
+]
+},
+{
+"name": "Highvelder",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Highway Mail",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Hoedspruit Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "I Africa",
+"url": "https://iafrica.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://iafrica.com/feed/"
+]
+},
+{
+"name": "Impact Radio",
+"url": "https://impactradio.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://impactradio.co.za/feed/"
+]
+},
+{
+"name": "Joburg East Express",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Kathorus Mail",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Kaya FM",
+"url": "https://www.kaya959.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.kaya959.co.za/feed/"
+]
+},
+{
+"name": "Kempton Express",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Knysna Plett Herald",
+"url": "https://www.knysnaplettherald.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.knysnaplettherald.com/feed"
+]
+},
+{
+"name": "Kormorant",
+"url": "https://kormorant.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://kormorant.co.za/feed/"
+]
+},
+{
+"name": "Kruger 2 Canyon",
+"url": "https://kruger2canyon.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://kruger2canyon.co.za/feed/"
+]
+},
+{
+"name": "Krugersdorp News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Ladysmith Gazette",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Lenasia Rising Sun",
+"url": "https://risingsunnewspapers.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://risingsunnewspapers.co.za/feed/"
+]
+},
+{
+"name": "Lotus FM",
+"url": "https://www.lotusfm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.lotusfm.co.za/lotusfm/feed/"
+]
+},
+{
+"name": "Lowvelder",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Maritzburg Sun",
+"url": "https://witness.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://witness.co.za/feed/"
+]
+},
+{
+"name": "Mid South Coast Rising Sun",
+"url": "https://risingsunnewspapers.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://risingsunnewspapers.co.za/feed/"
+]
+},
+{
+"name": "Midrand Reporter",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Mossel Bay Advertiser",
+"url": "https://www.mosselbayadvertiser.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.mosselbayadvertiser.com/feed"
+]
+},
+{
+"name": "Mpumalanga News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "My PE",
+"url": "https://mype.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mype.co.za/feed/"
+]
+},
+{
+"name": "Nelspruit Post",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Newcastle Advertiser",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "North Coast Courier",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "North Eastern Tribune",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Northcliff Melville Times",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Northern Natal Courier",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Northglen News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Oudtshoorn Courant",
+"url": "https://www.oudtshoorncourant.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.oudtshoorncourant.com/feed"
+]
+},
+{
+"name": "Overport Rising Sun",
+"url": "https://risingsunnewspapers.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://risingsunnewspapers.co.za/feed/"
+]
+},
+{
+"name": "Parys Gazette",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Phoenix Sun",
+"url": "https://risingsunnewspapers.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://risingsunnewspapers.co.za/feed/"
+]
+},
+{
+"name": "Polokwane Observer",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Post",
+"url": "https://thepost.org.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thepost.org.za/feed/"
+]
+},
+{
+"name": "Potchefstroom Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Power FM",
+"url": "https://www.power987.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.power987.co.za/feed/"
+]
+},
+{
+"name": "Praag",
+"url": "https://praag.co.za",
+"country": "ZA",
+"lang": "af",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://praag.co.za/?feed=rss2"
+]
+},
+{
+"name": "Pretoria East Rekord",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Pretoria Moot Rekord",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Pretoria North Rekord",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Randburg Sun",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Randfontein Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Rep",
+"url": "https://therep.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://therep.co.za/atom/"
+]
+},
+{
+"name": "Ridge Times",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Roodeport Northsider",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Roodeport Record",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "SA News",
+"url": "https://www.sanews.gov.za",
+"country": "ZA",
+"lang": "en",
+"tier": "syndication",
+"medium": "news agency",
+"feeds": [
+"https://www.sanews.gov.za/rss.xml"
+]
+},
+{
+"name": "SABC 3",
+"url": "https://sabc3.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.sabc3.co.za/sabc3/feed/"
+]
+},
+{
+"name": "SABC Children",
+"url": "https://www.sabc.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.sabc.co.za/sabc/feed/"
+]
+},
+{
+"name": "SABC Education",
+"url": "https://www.sabceducation.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.sabceducation.co.za/sabceducation/feed/"
+]
+},
+{
+"name": "SABC Sport",
+"url": "https://www.sabcsport.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.sabcsport.com/rss"
+]
+},
+{
+"name": "Sandton Chronicle",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Sedibeng Ster",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Smile 90.4",
+"url": "https://smilefm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://smilefm.co.za/feed/"
+]
+},
+{
+"name": "South Africa Press",
+"url": "https://southafricapress.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://southafricapress.com/feed/"
+]
+},
+{
+"name": "South Africa Times",
+"url": "https://southafricatimes.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://southafricatimes.co.za/rss.xml"
+]
+},
+{
+"name": "South Africa Today",
+"url": "https://southafricatoday.net",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://southafricatoday.net/feed/"
+]
+},
+{
+"name": "South Coast Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "South Coast Sun",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "South Coast Weekly Gazette",
+"url": "https://tabloidmedia.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://tabloidmedia.co.za/feed/"
+]
+},
+{
+"name": "Southlands Sun",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Sport 24",
+"url": "https://www.news24.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.news24.com/arc/outboundfeeds/rss/?outputType=xml"
+]
+},
+{
+"name": "St. Francis Chronicle",
+"url": "https://stfrancischronicle.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://stfrancischronicle.com/feed/"
+]
+},
+{
+"name": "Standerton Advertiser",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Steelburger",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Suid Kaap Forum",
+"url": "https://www.suidkaapforum.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.suidkaapforum.com/feed"
+]
+},
+{
+"name": "Talk of the Town",
+"url": "https://talkofthetown.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://talkofthetown.co.za/atom/"
+]
+},
+{
+"name": "Tembisan",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "The African Mirror",
+"url": "https://theafricanmirror.africa",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://theafricanmirror.africa/feed/"
+]
+},
+{
+"name": "The Newspaper",
+"url": "https://thenewspaper.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thenewspaper.co.za/feed/"
+]
+},
+{
+"name": "The Public News Hub",
+"url": "https://www.publicnewshub.com",
+"country": "ZA",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.publicnewshub.com/feed/"
+]
+},
+{
+"name": "Tuks FM",
+"url": "https://www.tuksfm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://www.tuksfm.co.za/feed/"
+]
+},
+{
+"name": "Umhlanga",
+"url": "https://theumhlangamagazine.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://theumhlangamagazine.co.za/feed.xml"
+]
+},
+{
+"name": "Vaal Weekblad",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Village News",
+"url": "https://www.thevillagenews.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.thevillagenews.co.za/feed/"
+]
+},
+{
+"name": "Voice of the Cape",
+"url": "https://vocfm.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://vocfm.co.za/feed/"
+]
+},
+{
+"name": "Vryheid Herald",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "White River Post",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Witbank News",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Wits Vuvuzela",
+"url": "https://witsvuvuzela.com",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://witsvuvuzela.com/feed/"
+]
+},
+{
+"name": "Zigzag surf magazine",
+"url": "https://zigzag.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://zigzag.co.za/feed/"
+]
+},
+{
+"name": "Zululand Observer",
+"url": "https://www.citizen.co.za",
+"country": "ZA",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.citizen.co.za/feed/"
+]
+},
+{
+"name": "Kitwe On Line",
+"url": "https://kitweonline.com",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://kitweonline.com/feed"
+]
+},
+{
+"name": "Lusaka Star",
+"url": "https://lusakastar.com",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://lusakastar.com/feed"
+]
+},
+{
+"name": "Mwebantu News",
+"url": "https://mwebantu.news",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mwebantu.news/feed/"
+]
+},
+{
+"name": "Tech Trends",
+"url": "https://www.techtrends.co.zm",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.techtrends.co.zm/feed/"
+]
+},
+{
+"name": "Tumfweko",
+"url": "https://tumfweko.com",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://tumfweko.com/feed/"
+]
+},
+{
+"name": "Zam Foot",
+"url": "https://zambianfootball.co.zm",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zambianfootball.co.zm/feed/"
+]
+},
+{
+"name": "Zambia 24",
+"url": "http://zambia24.com",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zambia24.com/feed/"
+]
+},
+{
+"name": "Zambian Football",
+"url": "https://betpower.co.zm",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://betpower.co.zm/feed/"
+]
+},
+{
+"name": "Zambian Mining Magazine",
+"url": "https://www.miningnewszambia.com",
+"country": "ZM",
+"lang": "en",
+"tier": "trade",
+"medium": "magazine",
+"feeds": [
+"https://www.miningnewszambia.com/feed/"
+]
+},
+{
+"name": "Zambian News Network",
+"url": "https://zambianewsnetwork.com",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zambianewsnetwork.com/feed/"
+]
+},
+{
+"name": "Zambian Politics",
+"url": "https://www.zambianpolitics.com",
+"country": "ZM",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.zambianpolitics.com/feeds/posts/default"
+]
+},
+{
+"name": "ZNBC",
+"url": "https://znbc.co.zm",
+"country": "ZM",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://znbc.co.zm/?feed=rss2"
+]
+},
+{
+"name": "263 Chat",
+"url": "https://www.263chat.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.263chat.com/feed/"
+]
+},
+{
+"name": "3 MOB",
+"url": "https://3-mob.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://3-mob.com/feed/"
+]
+},
+{
+"name": "98.4 Midlands",
+"url": "http://984midlands.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"http://984midlands.co.zw/feed/"
+]
+},
+{
+"name": "All in Zimbabwe",
+"url": "https://www.allinzimbabwe.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.allinzimbabwe.com/feed/"
+]
+},
+{
+"name": "Daily News",
+"url": "https://dailynews.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://dailynews.co.zw/feed/"
+]
+},
+{
+"name": "Harare Metro News",
+"url": "https://hararemetronews.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://hararemetronews.com/feed/"
+]
+},
+{
+"name": "I Harare",
+"url": "https://iharare.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://iharare.com/feed/"
+]
+},
+{
+"name": "Insider",
+"url": "https://insiderzim.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://insiderzim.com/feed/"
+]
+},
+{
+"name": "Khulumani FM",
+"url": "https://skyzmetroradio.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://skyzmetroradio.co.zw/feed/"
+]
+},
+{
+"name": "Mbare Times",
+"url": "https://mbaretimes.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://mbaretimes.com/feed/"
+]
+},
+{
+"name": "Mirror",
+"url": "https://www.masvingomirror.com",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.masvingomirror.com/feed/"
+]
+},
+{
+"name": "My Zimbabwe",
+"url": "https://www.myzimbabwe.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.myzimbabwe.co.zw/feed"
+]
+},
+{
+"name": "Nehanda Radio",
+"url": "https://nehandaradio.com",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://nehandaradio.com/feed/"
+]
+},
+{
+"name": "News of the South",
+"url": "http://newsofthesouth.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"http://newsofthesouth.com/feed/"
+]
+},
+{
+"name": "Soccer 24",
+"url": "https://www.soccer24.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.soccer24.co.zw/feed/"
+]
+},
+{
+"name": "Southern Eye",
+"url": "https://southerneye.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://southerneye.co.zw/feed/"
+]
+},
+{
+"name": "Standard",
+"url": "https://thestandard.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thestandard.co.zw/feed/"
+]
+},
+{
+"name": "Sun",
+"url": "https://thesunnews.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://thesunnews.co.zw/feed/"
+]
+},
+{
+"name": "Tech Zim",
+"url": "https://www.techzim.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.techzim.co.zw/feed/"
+]
+},
+{
+"name": "Techno Mag",
+"url": "https://technomag.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://technomag.co.zw/feed/"
+]
+},
+{
+"name": "Zi FM",
+"url": "https://zifmstereo.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "broadcast",
+"feeds": [
+"https://zifmstereo.co.zw/feed/"
+]
+},
+{
+"name": "Zi Metro",
+"url": "https://zimetro.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zimetro.co.zw/feed/"
+]
+},
+{
+"name": "Zim Buzz",
+"url": "https://zimbuzz.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://zimbuzz.co.zw/feed/"
+]
+},
+{
+"name": "Zim Daily",
+"url": "https://www.zimdaily.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.zimdaily.com/rss.xml"
+]
+},
+{
+"name": "Zim Eye",
+"url": "https://www.zimeye.net",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.zimeye.net/feed/"
+]
+},
+{
+"name": "Zimbabwe Independent",
+"url": "https://www.theindependent.co.zw",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.theindependent.co.zw/feed/"
+]
+},
+{
+"name": "Zimbabwe Mail",
+"url": "https://thezimbabwemail.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://thezimbabwemail.com/feed/"
+]
+},
+{
+"name": "Zimbabwe Online News",
+"url": "https://www.zimbabweonlinenews.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.zimbabweonlinenews.com/feed/"
+]
+},
+{
+"name": "Zimbabwe Situation",
+"url": "https://www.zimbabwesituation.com",
+"country": "ZW",
+"lang": "en",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://www.zimbabwesituation.com/feed/"
+]
+},
+{
+"name": "Zimbabwean",
+"url": "https://www.thezimbabwean.co",
+"country": "ZW",
+"lang": "en",
+"tier": "national",
+"medium": "newspaper",
+"feeds": [
+"https://www.thezimbabwean.co/feed/"
+]
+}
+]

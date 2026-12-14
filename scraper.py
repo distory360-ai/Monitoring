@@ -907,6 +907,21 @@ SOURCES = [
      "country": "KE", "lang": "en", "tier": "trade", "crawl": False},
 ]
 
+# African outlets found on Wikidata and in the ABYZ News Links directory, each checked live before it was listed: its
+# robots.txt lets MediaPulseBot in, and its feed carried stories from the previous three weeks (sources_africa.json,
+# built 14 Dec 2026). Same shape as SOURCES; "medium" says newspaper, internet, broadcast, magazine or news agency. A
+# site already listed above keeps its hand-written entry.
+def _load_extra_sources(path: str) -> list[dict]:
+    if not os.path.exists(path):
+        return []
+    known = {urlparse(s["url"]).netloc.lower().removeprefix("www.") for s in SOURCES}
+    with open(path, encoding="utf-8") as fh:
+        extra = json.load(fh)
+    return [s for s in extra if urlparse(s["url"]).netloc.lower().removeprefix("www.") not in known]
+
+
+SOURCES += _load_extra_sources(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources_africa.json"))
+
 # Google News editions queried with country-specific brand names: (gl, language)
 GOOGLE_NEWS_EDITIONS = [
     ("KE", "en"), ("NG", "en"), ("ZA", "en"), ("GH", "en"),
