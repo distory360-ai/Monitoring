@@ -898,6 +898,19 @@ SOURCES = [
      "lang": "en", "tier": "trade"},
     {"name": "VICE News", "url": "https://www.vice.com", "country": "US", "lang": "en", "tier": "international",
      "crawl": False},
+    # ══ AFRICAN-LANGUAGE SERVICES (checked live 14 Dec 2026) ══════════════════
+    # RFI's own language desks, each with its own feed. Mandenkan is Bambara/Manding and Fulfulde is Pulaar: py3langid
+    # reads neither, so their declared lang is trusted (UNDETECTABLE).
+    {"name": "RFI Mandenkan", "url": "https://www.rfi.fr/ma", "country": "PAN", "lang": "bm", "tier": "international",
+     "feeds": ["https://www.rfi.fr/ma/rss"]},
+    {"name": "RFI Fulfulde", "url": "https://www.rfi.fr/ff", "country": "PAN", "lang": "ff", "tier": "international",
+     "feeds": ["https://www.rfi.fr/ff/rss"]},
+    {"name": "RFI Kiswahili", "url": "https://www.rfi.fr/sw", "country": "PAN", "lang": "sw", "tier": "international",
+     "feeds": ["https://www.rfi.fr/sw/rss"]},
+    {"name": "RFI Hausa", "url": "https://www.rfi.fr/ha", "country": "PAN", "lang": "ha", "tier": "international",
+     "feeds": ["https://www.rfi.fr/ha/rss"]},
+    {"name": "Ilanga", "url": "https://ilanganews.co.za", "country": "ZA", "lang": "zu", "tier": "national",
+     "feeds": ["https://ilanganews.co.za/feed/"]},
     # ══ ADDED FROM AWF SEPTEMBER 2026 COVERAGE REPORT ════════════════════════
     {"name": "La Fortune RDC", "url": "https://lafortunerdc.net", "country": "CD", "lang": "fr", "tier": "digital"},
     {"name": "Geopolis Magazine", "url": "https://geopolismagazine.org", "country": "CD", "lang": "fr", "tier": "trade"},
