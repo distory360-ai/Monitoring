@@ -68,12 +68,27 @@ def _to_date(published_at: str) -> str | None:
         return None
 
 
+# Title and link share one btree entry in the unique index news_title_link_uq, which Postgres caps at about 2,700 bytes.
+# One oversized title (scraped page text, not a headline) failed the whole batch on 14 Dec 2026, so titles are cut to a
+# headline's length and to what the link leaves, the same way every run so ON CONFLICT still deduplicates.
+MAX_TITLE_CHARS = 300
+MAX_KEY_BYTES = 2000
+
+
+def _fit_title(title: str | None, link: str) -> str | None:
+    """The title cut to fit the index beside its link, or None when the link alone is too long to store."""
+    room = MAX_KEY_BYTES - len(link.encode("utf-8"))
+    if room <= 0:
+        return None
+    return (title or "")[:MAX_TITLE_CHARS].encode("utf-8")[:room].decode("utf-8", "ignore")
+
+
 def _row_to_news(row: sqlite3.Row, companies: str) -> dict:
     url = row["url"] or ""
     return {
         "id": hashlib.sha1(url.encode("utf-8")).hexdigest() if url else None,
         "source": row["source"],
-        "title": row["title"],
+        "title": _fit_title(row["title"], url),
         "summary": row["summary"],
         "full_text": row["text"],
         "link": url,
@@ -123,26 +138,31 @@ def main() -> None:
             for row in rows:
                 orgs = [o[0] for o in sconn.execute(
                     "SELECT org FROM orgs WHERE article_id = ?", (row["id"],))]
-                records.append(_row_to_news(row, ", ".join(orgs)))
+                rec = _row_to_news(row, ", ".join(orgs))
+                if rec["title"] is None:
+                    log.warning(f"Skipped article {row['id']}: its link is too long to index ({len(rec['link'])} chars)")
+                    continue
+                records.append(rec)
 
             with pconn.cursor() as cur:
-                psycopg2.extras.execute_values(
-                    cur,
-                    """
-                    INSERT INTO public.news
-                        (id, source, title, summary, full_text, link, author,
-                         published_date, collected_date, category, sentiment_score,
-                         sentiment_label, keywords, companies_mentioned, date, text_length)
-                    VALUES %s
-                    ON CONFLICT (title, link) DO NOTHING
-                    """,
-                    [(
-                        r["id"], r["source"], r["title"], r["summary"], r["full_text"],
-                        r["link"], r["author"], r["published_date"], r["collected_date"],
-                        r["category"], r["sentiment_score"], r["sentiment_label"],
-                        r["keywords"], r["companies_mentioned"], r["date"], r["text_length"],
-                    ) for r in records],
-                )
+                if records:
+                    psycopg2.extras.execute_values(
+                        cur,
+                        """
+                        INSERT INTO public.news
+                            (id, source, title, summary, full_text, link, author,
+                             published_date, collected_date, category, sentiment_score,
+                             sentiment_label, keywords, companies_mentioned, date, text_length)
+                        VALUES %s
+                        ON CONFLICT (title, link) DO NOTHING
+                        """,
+                        [(
+                            r["id"], r["source"], r["title"], r["summary"], r["full_text"],
+                            r["link"], r["author"], r["published_date"], r["collected_date"],
+                            r["category"], r["sentiment_score"], r["sentiment_label"],
+                            r["keywords"], r["companies_mentioned"], r["date"], r["text_length"],
+                        ) for r in records],
+                    )
             pconn.commit()
 
             watermark = rows[-1]["id"]
