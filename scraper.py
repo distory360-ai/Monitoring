@@ -911,6 +911,17 @@ SOURCES = [
      "feeds": ["https://www.rfi.fr/ha/rss"]},
     {"name": "Ilanga", "url": "https://ilanganews.co.za", "country": "ZA", "lang": "zu", "tier": "national",
      "feeds": ["https://ilanganews.co.za/feed/"]},
+    # Fana's language desks (checked live 15 Dec 2026). Feeds are on fanabc.com but the articles live on fanamc.com,
+    # so the source URL names the article host and path; Afar (Qafar af) is undetectable, so its lang is trusted.
+    {"name": "Fana Afar", "url": "https://www.fanamc.com/afar", "country": "ET", "lang": "aa", "tier": "national",
+     "feeds": ["https://www.fanabc.com/afar/feed/"]},
+    {"name": "Fana Afaan Oromoo", "url": "https://www.fanamc.com/afaanoromoo", "country": "ET", "lang": "om",
+     "tier": "national", "feeds": ["https://www.fanabc.com/afaanoromoo/feed/"]},
+    {"name": "Fana Tigrigna", "url": "https://www.fanamc.com/tigrigna", "country": "ET", "lang": "ti", "tier": "national",
+     "feeds": ["https://www.fanabc.com/tigrigna/feed/"]},
+    # Its own host, so it no longer falls through to the English Leadership entry.
+    {"name": "Leadership Hausa", "url": "https://hausa.leadership.ng", "country": "NG", "lang": "ha", "tier": "national",
+     "feeds": ["https://hausa.leadership.ng/feed/"]},
     # ══ ADDED FROM AWF SEPTEMBER 2026 COVERAGE REPORT ════════════════════════
     {"name": "La Fortune RDC", "url": "https://lafortunerdc.net", "country": "CD", "lang": "fr", "tier": "digital"},
     {"name": "Geopolis Magazine", "url": "https://geopolismagazine.org", "country": "CD", "lang": "fr", "tier": "trade"},
@@ -983,12 +994,12 @@ LANGUAGE_NAMES = {
     "zu": "Zulu", "xh": "Xhosa", "af": "Afrikaans", "st": "Sesotho", "nso": "Sepedi", "tn": "Setswana",
     "ln": "Lingala", "kik": "Gikuyu", "luo": "Dholuo", "mg": "Malagasy", "wo": "Wolof", "ff": "Fulfulde",
     "fuv": "Fulfulde", "tw": "Twi", "ak": "Akan", "ee": "Ewe", "ny": "Chichewa", "bm": "Bambara",
-    "kab": "Kabyle", "ber": "Amazigh", "und": "Unknown",
+    "kab": "Kabyle", "ber": "Amazigh", "aa": "Afar", "und": "Unknown",
 }
 
 # Languages py3langid has no model for — trust the page / source declaration for these.
 UNDETECTABLE = {"ti", "wo", "luo", "tw", "ak", "ee", "ny", "bm", "rn", "nd", "tn", "ts", "ve", "ss",
-                "kg", "ff", "ber", "tzm", "lua", "sg", "ki", "mer", "kam", "guz", "luy"}
+                "kg", "ff", "ber", "tzm", "lua", "sg", "ki", "mer", "kam", "guz", "luy", "aa"}
 
 # Detector variants folded into the code reports use
 _LANG_ALIAS = {"arz": "ar", "ary": "ar", "apc": "ar", "ki": "kik", "fuv": "ff", "gug": "gn",
