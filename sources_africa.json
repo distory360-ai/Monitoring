@@ -10030,5 +10030,28 @@
 "feeds": [
 "https://www.thezimbabwean.co/feed/"
 ]
+},
+{
+"name": "Future Media News Oshiwambo",
+"url": "https://futuremedianews.com.na/category/oshiwambo",
+"country": "NA",
+"lang": "ng",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://futuremedianews.com.na/category/oshiwambo/feed/"
+]
+},
+{
+"name": "Omutumwa Oshiwambo",
+"url": "https://omutumwa.com/category/oshiwambo-news",
+"country": "NA",
+"lang": "ng",
+"tier": "digital",
+"medium": "internet",
+"feeds": [
+"https://omutumwa.com/category/oshiwambo-news/feed/"
+],
+"lookback_hours": 1440
 }
 ]

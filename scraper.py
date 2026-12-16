@@ -127,6 +127,7 @@ for _noisy in ("trafilatura", "htmldate", "courlan", "justext", "readability"):
 #   delay            : seconds between requests to this site
 #   discovery_timeout: seconds allowed for discovery (partial results are kept on timeout)
 #   crawl            : False = never crawl; still tagged when GDELT surfaces its articles
+#   wp_api           : a WordPress REST query for a section whose feed is switched off (Malawi24's Chichewa tag)
 
 # ─────────────────────────────────────────────────────────────
 # TOPIC / CLIENT MONITORING (topic trackers, unchanged intent,
@@ -747,6 +748,8 @@ SOURCES = [
     {"name": "NewZimbabwe", "url": "https://www.newzimbabwe.com", "country": "ZW", "lang": "en", "tier": "digital"},
     {"name": "Bulawayo24", "url": "https://bulawayo24.com", "country": "ZW", "lang": "en", "tier": "digital"},
     {"name": "Nyasa Times", "url": "https://www.nyasatimes.com", "country": "MW", "lang": "en", "tier": "digital"},
+    {"name": "Malawi24 Chichewa", "url": "https://malawi24.com/tag/chichewa", "country": "MW", "lang": "ny", "tier": "digital",
+     "wp_api": "https://malawi24.com/wp-json/wp/v2/posts?tags=12151&per_page=50&_fields=link,date_gmt,title"},
     {"name": "Malawi24", "url": "https://malawi24.com", "country": "MW", "lang": "en", "tier": "digital"},
     {"name": "The Nation (Malawi)", "url": "https://mwnation.com", "country": "MW", "lang": "en", "tier": "national"},
     {"name": "Times 360 Malawi", "url": "https://times.mw", "country": "MW", "lang": "en", "tier": "national",
@@ -994,12 +997,12 @@ LANGUAGE_NAMES = {
     "zu": "Zulu", "xh": "Xhosa", "af": "Afrikaans", "st": "Sesotho", "nso": "Sepedi", "tn": "Setswana",
     "ln": "Lingala", "kik": "Gikuyu", "luo": "Dholuo", "mg": "Malagasy", "wo": "Wolof", "ff": "Fulfulde",
     "fuv": "Fulfulde", "tw": "Twi", "ak": "Akan", "ee": "Ewe", "ny": "Chichewa", "bm": "Bambara",
-    "kab": "Kabyle", "ber": "Amazigh", "aa": "Afar", "und": "Unknown",
+    "kab": "Kabyle", "ber": "Amazigh", "aa": "Afar", "ng": "Oshiwambo", "und": "Unknown",
 }
 
 # Languages py3langid has no model for — trust the page / source declaration for these.
 UNDETECTABLE = {"ti", "wo", "luo", "tw", "ak", "ee", "ny", "bm", "rn", "nd", "tn", "ts", "ve", "ss",
-                "kg", "ff", "ber", "tzm", "lua", "sg", "ki", "mer", "kam", "guz", "luy", "aa"}
+                "kg", "ff", "ber", "tzm", "lua", "sg", "ki", "mer", "kam", "guz", "luy", "aa", "ng"}
 
 # Detector variants folded into the code reports use
 _LANG_ALIAS = {"arz": "ar", "ary": "ar", "apc": "ar", "ki": "kik", "fuv": "ff", "gug": "gn",
@@ -1802,7 +1805,10 @@ async def discover_source(f: Fetcher, src: dict, cutoff: dt.datetime, diag: Opti
                     e.get("title", ""), e.get("summary", ""))
         return len(parsed.entries)
 
-    feeds = list(dict.fromkeys(list(src.get("feeds", [])) + find_feed_links(html, base)))
+    discovered = find_feed_links(html, base)
+    if prefix:   # a section: the site-wide feeds its page links to carry the rest of the site, like its sitemaps
+        discovered = [u for u in discovered if urlparse(u).path.startswith(prefix)]
+    feeds = list(dict.fromkeys(list(src.get("feeds", [])) + discovered))
     got = 0
     for feed_url in feeds[:4]:
         got += await read_feed(feed_url)
@@ -1813,8 +1819,8 @@ async def discover_source(f: Fetcher, src: dict, cutoff: dt.datetime, diag: Opti
                 break
 
     # 3) WordPress REST API: many African outlets run WordPress with broken feeds/sitemaps
-    if len(found) < 15 and not prefix:
-        res = await f.get(root + "/wp-json/wp/v2/posts?per_page=50&_fields=link,date_gmt,title")
+    if len(found) < 15 and (not prefix or src.get("wp_api")):
+        res = await f.get(src.get("wp_api") or root + "/wp-json/wp/v2/posts?per_page=50&_fields=link,date_gmt,title")
         if res.resp is not None and "json" in res.resp.headers.get("content-type", "").lower():
             try:
                 posts = res.resp.json()
@@ -2723,7 +2729,10 @@ async def process_candidates(conn: sqlite3.Connection, f: Fetcher, cands: list[C
     deadline = deadline or (time.monotonic() + 10 ** 9)
     unique: dict[str, Candidate] = {}
     for c in cands:
-        if c.url and c.url not in unique:
+        # a section that declares a language the detector can't read (Malawi24's Chichewa desk) wins over the
+        # whole-site source that found the same article, so its language survives
+        if c.url and (c.url not in unique or (normalize_lang(c.lang) in UNDETECTABLE
+                                              and normalize_lang(unique[c.url].lang) not in UNDETECTABLE)):
             unique[c.url] = c
     seen = already_seen(conn, list(unique))
     todo = [c for u, c in unique.items() if u not in seen]
